@@ -1,0 +1,11 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emoemcmenpro:spruce_glassdoor"
+    },
+    "components": {
+      "minecraft:icon": "emoemcmenpro:spruce_glassdoor"
+    }
+  }
+}

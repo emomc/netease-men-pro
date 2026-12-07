@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emoemcmenpro:mcw_crimson_cottage_door"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "A",
+      "B",
+      "A"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:crimson_planks"
+      },
+      "B": {
+        "item": "emoemcmenpro:mcw_print_spruce"
+      }
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emoemcmenpro:mcw_crimson_cottage_door",
+      "count": 1
+    }
+  }
+}

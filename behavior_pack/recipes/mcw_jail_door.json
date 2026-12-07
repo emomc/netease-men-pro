@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emoemcmenpro:mcw_jail_door"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "BB",
+      "BB",
+      "BB"
+    ],
+    "key": {
+      "B": {
+        "item": "minecraft:iron_bars"
+      }
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emoemcmenpro:mcw_jail_door",
+      "count": 1
+    }
+  }
+}

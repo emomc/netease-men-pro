@@ -1,0 +1,1161 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "emoemcmenpro:mcw_jungle_glass_door_block",
+      "category": "none",
+      "states": {
+        "emoemcmenpro:facing": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "emoemcmenpro:open": [
+          0,
+          1
+        ],
+        "emoemcmenpro:powered": [
+          0,
+          1
+        ],
+        "emoemcmenpro:hinge": [
+          0,
+          1
+        ],
+        "emoemcmenpro:upper": [
+          0,
+          1
+        ]
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.macaw.a761369c4349b461da63",
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          3
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          3
+        ]
+      },
+      "netease:pathable": {
+        "value": false
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "emoemcmenpro:mcw_jungle_glass_door",
+          "render_method": "alpha_test_single_sided",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3.0
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:friction": 0.6,
+      "minecraft:loot": "loot_tables/empty.json",
+      "netease:listen_block_remove": {
+        "value": true
+      },
+      "netease:neighborchanged_sendto_script": {
+        "value": true
+      },
+      "netease:redstone": {
+        "type": "consumer",
+        "strength": 0
+      },
+      "netease:redstone_property": {
+        "value": "break_on_push"
+      },
+      "netease:solid": {
+        "value": false
+      },
+      "netease:water_destory": {
+        "value": false
+      },
+      "netease:tier": {
+        "digger": "hatchet",
+        "level": 0,
+        "destroy_special": false
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 0 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.a761369c4349b461da63",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 0 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.15260c0d5548c304b051",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 0 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.20307cdab54b418e9b9d",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 0 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.afa79ab66220513b1bf3",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 0 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.da5834a7e6692ca20823",
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 0 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.7b4aea87cabdef2612cd",
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 0 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.78300b37c01db64c3e18",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 0 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.904b4ebab318489037da",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 1 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.e49d7e7ae2919bd8d55e",
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 1 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.1af412c6ef30fb77d779",
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 1 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.da5834a7e6692ca20823",
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 1 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.7b4aea87cabdef2612cd",
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 1 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.296da3da1cc4cc9ab932",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 1 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.3198ec0b6b990375cce0",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 1 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.a761369c4349b461da63",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 1 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.15260c0d5548c304b051",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 2 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.5a109620ccae4814d7ce",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 2 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.deac9aba77465b126051",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 2 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.296da3da1cc4cc9ab932",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 2 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.3198ec0b6b990375cce0",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 2 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.e7740d515d2b8e9a180d",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 2 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.3a51ac07a54fbcd3a1c8",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 2 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.e49d7e7ae2919bd8d55e",
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 2 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.1af412c6ef30fb77d779",
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 3 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.78300b37c01db64c3e18",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 3 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.904b4ebab318489037da",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 3 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.e7740d515d2b8e9a180d",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 3 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.3a51ac07a54fbcd3a1c8",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 3 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.20307cdab54b418e9b9d",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 3 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 0 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.afa79ab66220513b1bf3",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 3 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.5a109620ccae4814d7ce",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 3 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:hinge') == 1 && q.block_state('emoemcmenpro:upper') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.macaw.deac9aba77465b126051",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      }
+    ]
+  }
+}

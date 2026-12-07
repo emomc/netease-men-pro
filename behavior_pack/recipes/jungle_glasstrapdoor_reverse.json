@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "emoemcmenpro:jungle_glasstrapdoor_reverse"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "ingredients": [
+      {
+        "item": "emoemcmenpro:jungle_glasstrapdoor"
+      }
+    ],
+    "result": {
+      "item": "minecraft:jungle_trapdoor",
+      "count": 1
+    }
+  }
+}

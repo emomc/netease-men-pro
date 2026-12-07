@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emoemcmenpro:mcw_garage_black_door"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "BBB",
+      "BAB",
+      "BBB"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:black_dye"
+      },
+      "B": {
+        "item": "emoemcmenpro:mcw_garage_white_door"
+      }
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emoemcmenpro:mcw_garage_black_door",
+      "count": 8
+    }
+  }
+}

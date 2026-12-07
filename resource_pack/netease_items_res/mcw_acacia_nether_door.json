@@ -1,0 +1,11 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emoemcmenpro:mcw_acacia_nether_door"
+    },
+    "components": {
+      "minecraft:icon": "emoemcmenpro:mcw_acacia_nether_door"
+    }
+  }
+}

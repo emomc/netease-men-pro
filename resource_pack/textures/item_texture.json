@@ -1,0 +1,786 @@
+{
+  "resource_pack_name": "men_pro",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "emoemcmenpro:oak_glassdoor": {
+      "textures": "textures/items/glass_doors/oak_glassdoor"
+    },
+    "emoemcmenpro:spruce_glassdoor": {
+      "textures": "textures/items/glass_doors/spruce_glassdoor"
+    },
+    "emoemcmenpro:birch_glassdoor": {
+      "textures": "textures/items/glass_doors/birch_glassdoor"
+    },
+    "emoemcmenpro:jungle_glassdoor": {
+      "textures": "textures/items/glass_doors/jungle_glassdoor"
+    },
+    "emoemcmenpro:acacia_glassdoor": {
+      "textures": "textures/items/glass_doors/acacia_glassdoor"
+    },
+    "emoemcmenpro:dark_oak_glassdoor": {
+      "textures": "textures/items/glass_doors/dark_oak_glassdoor"
+    },
+    "emoemcmenpro:iron_glassdoor": {
+      "textures": "textures/items/glass_doors/iron_glassdoor"
+    },
+    "emoemcmenpro:mcw_acacia_bamboo_door": {
+      "textures": "textures/items/macaw/acacia_bamboo_door"
+    },
+    "emoemcmenpro:mcw_acacia_bark_glass_door": {
+      "textures": "textures/items/macaw/acacia_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_acacia_barn_door": {
+      "textures": "textures/items/macaw/acacia_barn_door"
+    },
+    "emoemcmenpro:mcw_acacia_barn_glass_door": {
+      "textures": "textures/items/macaw/acacia_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_acacia_beach_door": {
+      "textures": "textures/items/macaw/acacia_beach_door"
+    },
+    "emoemcmenpro:mcw_acacia_classic_door": {
+      "textures": "textures/items/macaw/acacia_classic_door"
+    },
+    "emoemcmenpro:mcw_acacia_cottage_door": {
+      "textures": "textures/items/macaw/acacia_cottage_door"
+    },
+    "emoemcmenpro:mcw_acacia_four_panel_door": {
+      "textures": "textures/items/macaw/acacia_four_panel_door"
+    },
+    "emoemcmenpro:mcw_acacia_glass_door": {
+      "textures": "textures/items/macaw/acacia_glass_door"
+    },
+    "emoemcmenpro:mcw_acacia_japanese2_door": {
+      "textures": "textures/items/macaw/acacia_japanese2_door"
+    },
+    "emoemcmenpro:mcw_acacia_japanese_door": {
+      "textures": "textures/items/macaw/acacia_japanese_door"
+    },
+    "emoemcmenpro:mcw_acacia_modern_door": {
+      "textures": "textures/items/macaw/acacia_modern_door"
+    },
+    "emoemcmenpro:mcw_acacia_mystic_door": {
+      "textures": "textures/items/macaw/acacia_mystic_door"
+    },
+    "emoemcmenpro:mcw_acacia_nether_door": {
+      "textures": "textures/items/macaw/acacia_nether_door"
+    },
+    "emoemcmenpro:mcw_acacia_paper_door": {
+      "textures": "textures/items/macaw/acacia_paper_door"
+    },
+    "emoemcmenpro:mcw_acacia_stable_door": {
+      "textures": "textures/items/macaw/acacia_stable_door"
+    },
+    "emoemcmenpro:mcw_acacia_stable_head_door": {
+      "textures": "textures/items/macaw/acacia_stable_head_door"
+    },
+    "emoemcmenpro:mcw_acacia_swamp_door": {
+      "textures": "textures/items/macaw/acacia_swamp_door"
+    },
+    "emoemcmenpro:mcw_acacia_waffle_door": {
+      "textures": "textures/items/macaw/acacia_waffle_door"
+    },
+    "emoemcmenpro:mcw_acacia_western_door": {
+      "textures": "textures/items/macaw/acacia_western_door"
+    },
+    "emoemcmenpro:mcw_acacia_whispering_door": {
+      "textures": "textures/items/macaw/acacia_whispering_door"
+    },
+    "emoemcmenpro:mcw_bamboo_bark_glass_door": {
+      "textures": "textures/items/macaw/bamboo_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_bamboo_barn_door": {
+      "textures": "textures/items/macaw/bamboo_barn_door"
+    },
+    "emoemcmenpro:mcw_bamboo_barn_glass_door": {
+      "textures": "textures/items/macaw/bamboo_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_bamboo_beach_door": {
+      "textures": "textures/items/macaw/bamboo_beach_door"
+    },
+    "emoemcmenpro:mcw_bamboo_classic_door": {
+      "textures": "textures/items/macaw/bamboo_classic_door"
+    },
+    "emoemcmenpro:mcw_bamboo_cottage_door": {
+      "textures": "textures/items/macaw/bamboo_cottage_door"
+    },
+    "emoemcmenpro:mcw_bamboo_four_panel_door": {
+      "textures": "textures/items/macaw/bamboo_four_panel_door"
+    },
+    "emoemcmenpro:mcw_bamboo_glass_door": {
+      "textures": "textures/items/macaw/bamboo_glass_door"
+    },
+    "emoemcmenpro:mcw_bamboo_japanese2_door": {
+      "textures": "textures/items/macaw/bamboo_japanese2_door"
+    },
+    "emoemcmenpro:mcw_bamboo_japanese_door": {
+      "textures": "textures/items/macaw/bamboo_japanese_door"
+    },
+    "emoemcmenpro:mcw_bamboo_modern_door": {
+      "textures": "textures/items/macaw/bamboo_modern_door"
+    },
+    "emoemcmenpro:mcw_bamboo_mystic_door": {
+      "textures": "textures/items/macaw/bamboo_mystic_door"
+    },
+    "emoemcmenpro:mcw_bamboo_nether_door": {
+      "textures": "textures/items/macaw/bamboo_nether_door"
+    },
+    "emoemcmenpro:mcw_bamboo_paper_door": {
+      "textures": "textures/items/macaw/bamboo_paper_door"
+    },
+    "emoemcmenpro:mcw_bamboo_stable_door": {
+      "textures": "textures/items/macaw/bamboo_stable_door"
+    },
+    "emoemcmenpro:mcw_bamboo_stable_head_door": {
+      "textures": "textures/items/macaw/bamboo_stable_head_door"
+    },
+    "emoemcmenpro:mcw_bamboo_swamp_door": {
+      "textures": "textures/items/macaw/bamboo_swamp_door"
+    },
+    "emoemcmenpro:mcw_bamboo_tropical_door": {
+      "textures": "textures/items/macaw/bamboo_tropical_door"
+    },
+    "emoemcmenpro:mcw_bamboo_waffle_door": {
+      "textures": "textures/items/macaw/bamboo_waffle_door"
+    },
+    "emoemcmenpro:mcw_bamboo_western_door": {
+      "textures": "textures/items/macaw/bamboo_western_door"
+    },
+    "emoemcmenpro:mcw_bamboo_whispering_door": {
+      "textures": "textures/items/macaw/bamboo_whispering_door"
+    },
+    "emoemcmenpro:mcw_birch_bamboo_door": {
+      "textures": "textures/items/macaw/birch_bamboo_door"
+    },
+    "emoemcmenpro:mcw_birch_bark_glass_door": {
+      "textures": "textures/items/macaw/birch_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_birch_barn_door": {
+      "textures": "textures/items/macaw/birch_barn_door"
+    },
+    "emoemcmenpro:mcw_birch_barn_glass_door": {
+      "textures": "textures/items/macaw/birch_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_birch_beach_door": {
+      "textures": "textures/items/macaw/birch_beach_door"
+    },
+    "emoemcmenpro:mcw_birch_classic_door": {
+      "textures": "textures/items/macaw/birch_classic_door"
+    },
+    "emoemcmenpro:mcw_birch_cottage_door": {
+      "textures": "textures/items/macaw/birch_cottage_door"
+    },
+    "emoemcmenpro:mcw_birch_four_panel_door": {
+      "textures": "textures/items/macaw/birch_four_panel_door"
+    },
+    "emoemcmenpro:mcw_birch_glass_door": {
+      "textures": "textures/items/macaw/birch_glass_door"
+    },
+    "emoemcmenpro:mcw_birch_japanese2_door": {
+      "textures": "textures/items/macaw/birch_japanese2_door"
+    },
+    "emoemcmenpro:mcw_birch_japanese_door": {
+      "textures": "textures/items/macaw/birch_japanese_door"
+    },
+    "emoemcmenpro:mcw_birch_modern_door": {
+      "textures": "textures/items/macaw/birch_modern_door"
+    },
+    "emoemcmenpro:mcw_birch_mystic_door": {
+      "textures": "textures/items/macaw/birch_mystic_door"
+    },
+    "emoemcmenpro:mcw_birch_nether_door": {
+      "textures": "textures/items/macaw/birch_nether_door"
+    },
+    "emoemcmenpro:mcw_birch_stable_door": {
+      "textures": "textures/items/macaw/birch_stable_door"
+    },
+    "emoemcmenpro:mcw_birch_stable_head_door": {
+      "textures": "textures/items/macaw/birch_stable_head_door"
+    },
+    "emoemcmenpro:mcw_birch_swamp_door": {
+      "textures": "textures/items/macaw/birch_swamp_door"
+    },
+    "emoemcmenpro:mcw_birch_tropical_door": {
+      "textures": "textures/items/macaw/birch_tropical_door"
+    },
+    "emoemcmenpro:mcw_birch_waffle_door": {
+      "textures": "textures/items/macaw/birch_waffle_door"
+    },
+    "emoemcmenpro:mcw_birch_western_door": {
+      "textures": "textures/items/macaw/birch_western_door"
+    },
+    "emoemcmenpro:mcw_birch_whispering_door": {
+      "textures": "textures/items/macaw/birch_whispering_door"
+    },
+    "emoemcmenpro:mcw_cherry_bamboo_door": {
+      "textures": "textures/items/macaw/cherry_bamboo_door"
+    },
+    "emoemcmenpro:mcw_cherry_bark_glass_door": {
+      "textures": "textures/items/macaw/cherry_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_cherry_barn_door": {
+      "textures": "textures/items/macaw/cherry_barn_door"
+    },
+    "emoemcmenpro:mcw_cherry_barn_glass_door": {
+      "textures": "textures/items/macaw/cherry_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_cherry_beach_door": {
+      "textures": "textures/items/macaw/cherry_beach_door"
+    },
+    "emoemcmenpro:mcw_cherry_classic_door": {
+      "textures": "textures/items/macaw/cherry_classic_door"
+    },
+    "emoemcmenpro:mcw_cherry_cottage_door": {
+      "textures": "textures/items/macaw/cherry_cottage_door"
+    },
+    "emoemcmenpro:mcw_cherry_four_panel_door": {
+      "textures": "textures/items/macaw/cherry_four_panel_door"
+    },
+    "emoemcmenpro:mcw_cherry_glass_door": {
+      "textures": "textures/items/macaw/cherry_glass_door"
+    },
+    "emoemcmenpro:mcw_cherry_japanese2_door": {
+      "textures": "textures/items/macaw/cherry_japanese2_door"
+    },
+    "emoemcmenpro:mcw_cherry_japanese_door": {
+      "textures": "textures/items/macaw/cherry_japanese_door"
+    },
+    "emoemcmenpro:mcw_cherry_modern_door": {
+      "textures": "textures/items/macaw/cherry_modern_door"
+    },
+    "emoemcmenpro:mcw_cherry_mystic_door": {
+      "textures": "textures/items/macaw/cherry_mystic_door"
+    },
+    "emoemcmenpro:mcw_cherry_nether_door": {
+      "textures": "textures/items/macaw/cherry_nether_door"
+    },
+    "emoemcmenpro:mcw_cherry_paper_door": {
+      "textures": "textures/items/macaw/cherry_paper_door"
+    },
+    "emoemcmenpro:mcw_cherry_stable_door": {
+      "textures": "textures/items/macaw/cherry_stable_door"
+    },
+    "emoemcmenpro:mcw_cherry_stable_head_door": {
+      "textures": "textures/items/macaw/cherry_stable_head_door"
+    },
+    "emoemcmenpro:mcw_cherry_swamp_door": {
+      "textures": "textures/items/macaw/cherry_swamp_door"
+    },
+    "emoemcmenpro:mcw_cherry_tropical_door": {
+      "textures": "textures/items/macaw/cherry_tropical_door"
+    },
+    "emoemcmenpro:mcw_cherry_waffle_door": {
+      "textures": "textures/items/macaw/cherry_waffle_door"
+    },
+    "emoemcmenpro:mcw_cherry_western_door": {
+      "textures": "textures/items/macaw/cherry_western_door"
+    },
+    "emoemcmenpro:mcw_cherry_whispering_door": {
+      "textures": "textures/items/macaw/cherry_whispering_door"
+    },
+    "emoemcmenpro:mcw_crimson_bamboo_door": {
+      "textures": "textures/items/macaw/crimson_bamboo_door"
+    },
+    "emoemcmenpro:mcw_crimson_barn_door": {
+      "textures": "textures/items/macaw/crimson_barn_door"
+    },
+    "emoemcmenpro:mcw_crimson_barn_glass_door": {
+      "textures": "textures/items/macaw/crimson_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_crimson_beach_door": {
+      "textures": "textures/items/macaw/crimson_beach_door"
+    },
+    "emoemcmenpro:mcw_crimson_classic_door": {
+      "textures": "textures/items/macaw/crimson_classic_door"
+    },
+    "emoemcmenpro:mcw_crimson_cottage_door": {
+      "textures": "textures/items/macaw/crimson_cottage_door"
+    },
+    "emoemcmenpro:mcw_crimson_four_panel_door": {
+      "textures": "textures/items/macaw/crimson_four_panel_door"
+    },
+    "emoemcmenpro:mcw_crimson_glass_door": {
+      "textures": "textures/items/macaw/crimson_glass_door"
+    },
+    "emoemcmenpro:mcw_crimson_japanese2_door": {
+      "textures": "textures/items/macaw/crimson_japanese2_door"
+    },
+    "emoemcmenpro:mcw_crimson_japanese_door": {
+      "textures": "textures/items/macaw/crimson_japanese_door"
+    },
+    "emoemcmenpro:mcw_crimson_modern_door": {
+      "textures": "textures/items/macaw/crimson_modern_door"
+    },
+    "emoemcmenpro:mcw_crimson_mystic_door": {
+      "textures": "textures/items/macaw/crimson_mystic_door"
+    },
+    "emoemcmenpro:mcw_crimson_paper_door": {
+      "textures": "textures/items/macaw/crimson_paper_door"
+    },
+    "emoemcmenpro:mcw_crimson_stable_door": {
+      "textures": "textures/items/macaw/crimson_stable_door"
+    },
+    "emoemcmenpro:mcw_crimson_stable_head_door": {
+      "textures": "textures/items/macaw/crimson_stable_head_door"
+    },
+    "emoemcmenpro:mcw_crimson_stem_glass_door": {
+      "textures": "textures/items/macaw/crimson_stem_glass_door"
+    },
+    "emoemcmenpro:mcw_crimson_swamp_door": {
+      "textures": "textures/items/macaw/crimson_swamp_door"
+    },
+    "emoemcmenpro:mcw_crimson_tropical_door": {
+      "textures": "textures/items/macaw/crimson_tropical_door"
+    },
+    "emoemcmenpro:mcw_crimson_waffle_door": {
+      "textures": "textures/items/macaw/crimson_waffle_door"
+    },
+    "emoemcmenpro:mcw_crimson_western_door": {
+      "textures": "textures/items/macaw/crimson_western_door"
+    },
+    "emoemcmenpro:mcw_crimson_whispering_door": {
+      "textures": "textures/items/macaw/crimson_whispering_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_bamboo_door": {
+      "textures": "textures/items/macaw/dark_oak_bamboo_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_bark_glass_door": {
+      "textures": "textures/items/macaw/dark_oak_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_barn_door": {
+      "textures": "textures/items/macaw/dark_oak_barn_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_barn_glass_door": {
+      "textures": "textures/items/macaw/dark_oak_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_beach_door": {
+      "textures": "textures/items/macaw/dark_oak_beach_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_classic_door": {
+      "textures": "textures/items/macaw/dark_oak_classic_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_cottage_door": {
+      "textures": "textures/items/macaw/dark_oak_cottage_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_glass_door": {
+      "textures": "textures/items/macaw/dark_oak_glass_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_japanese2_door": {
+      "textures": "textures/items/macaw/dark_oak_japanese2_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_japanese_door": {
+      "textures": "textures/items/macaw/dark_oak_japanese_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_modern_door": {
+      "textures": "textures/items/macaw/dark_oak_modern_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_mystic_door": {
+      "textures": "textures/items/macaw/dark_oak_mystic_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_nether_door": {
+      "textures": "textures/items/macaw/dark_oak_nether_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_paper_door": {
+      "textures": "textures/items/macaw/dark_oak_paper_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_stable_door": {
+      "textures": "textures/items/macaw/dark_oak_stable_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_stable_head_door": {
+      "textures": "textures/items/macaw/dark_oak_stable_head_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_swamp_door": {
+      "textures": "textures/items/macaw/dark_oak_swamp_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_tropical_door": {
+      "textures": "textures/items/macaw/dark_oak_tropical_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_waffle_door": {
+      "textures": "textures/items/macaw/dark_oak_waffle_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_western_door": {
+      "textures": "textures/items/macaw/dark_oak_western_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_whispering_door": {
+      "textures": "textures/items/macaw/dark_oak_whispering_door"
+    },
+    "emoemcmenpro:mcw_jail_door": {
+      "textures": "textures/items/macaw/jail_door"
+    },
+    "emoemcmenpro:mcw_jungle_bamboo_door": {
+      "textures": "textures/items/macaw/jungle_bamboo_door"
+    },
+    "emoemcmenpro:mcw_jungle_bark_glass_door": {
+      "textures": "textures/items/macaw/jungle_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_jungle_barn_door": {
+      "textures": "textures/items/macaw/jungle_barn_door"
+    },
+    "emoemcmenpro:mcw_jungle_barn_glass_door": {
+      "textures": "textures/items/macaw/jungle_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_jungle_classic_door": {
+      "textures": "textures/items/macaw/jungle_classic_door"
+    },
+    "emoemcmenpro:mcw_jungle_cottage_door": {
+      "textures": "textures/items/macaw/jungle_cottage_door"
+    },
+    "emoemcmenpro:mcw_jungle_four_panel_door": {
+      "textures": "textures/items/macaw/jungle_four_panel_door"
+    },
+    "emoemcmenpro:mcw_jungle_glass_door": {
+      "textures": "textures/items/macaw/jungle_glass_door"
+    },
+    "emoemcmenpro:mcw_jungle_japanese2_door": {
+      "textures": "textures/items/macaw/jungle_japanese2_door"
+    },
+    "emoemcmenpro:mcw_jungle_japanese_door": {
+      "textures": "textures/items/macaw/jungle_japanese_door"
+    },
+    "emoemcmenpro:mcw_jungle_modern_door": {
+      "textures": "textures/items/macaw/jungle_modern_door"
+    },
+    "emoemcmenpro:mcw_jungle_mystic_door": {
+      "textures": "textures/items/macaw/jungle_mystic_door"
+    },
+    "emoemcmenpro:mcw_jungle_nether_door": {
+      "textures": "textures/items/macaw/jungle_nether_door"
+    },
+    "emoemcmenpro:mcw_jungle_paper_door": {
+      "textures": "textures/items/macaw/jungle_paper_door"
+    },
+    "emoemcmenpro:mcw_jungle_stable_door": {
+      "textures": "textures/items/macaw/jungle_stable_door"
+    },
+    "emoemcmenpro:mcw_jungle_stable_head_door": {
+      "textures": "textures/items/macaw/jungle_stable_head_door"
+    },
+    "emoemcmenpro:mcw_jungle_swamp_door": {
+      "textures": "textures/items/macaw/jungle_swamp_door"
+    },
+    "emoemcmenpro:mcw_jungle_tropical_door": {
+      "textures": "textures/items/macaw/jungle_tropical_door"
+    },
+    "emoemcmenpro:mcw_jungle_waffle_door": {
+      "textures": "textures/items/macaw/jungle_waffle_door"
+    },
+    "emoemcmenpro:mcw_jungle_western_door": {
+      "textures": "textures/items/macaw/jungle_western_door"
+    },
+    "emoemcmenpro:mcw_jungle_whispering_door": {
+      "textures": "textures/items/macaw/jungle_whispering_door"
+    },
+    "emoemcmenpro:mcw_mangrove_bamboo_door": {
+      "textures": "textures/items/macaw/mangrove_bamboo_door"
+    },
+    "emoemcmenpro:mcw_mangrove_bark_glass_door": {
+      "textures": "textures/items/macaw/mangrove_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_mangrove_barn_door": {
+      "textures": "textures/items/macaw/mangrove_barn_door"
+    },
+    "emoemcmenpro:mcw_mangrove_barn_glass_door": {
+      "textures": "textures/items/macaw/mangrove_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_mangrove_beach_door": {
+      "textures": "textures/items/macaw/mangrove_beach_door"
+    },
+    "emoemcmenpro:mcw_mangrove_classic_door": {
+      "textures": "textures/items/macaw/mangrove_classic_door"
+    },
+    "emoemcmenpro:mcw_mangrove_cottage_door": {
+      "textures": "textures/items/macaw/mangrove_cottage_door"
+    },
+    "emoemcmenpro:mcw_mangrove_four_panel_door": {
+      "textures": "textures/items/macaw/mangrove_four_panel_door"
+    },
+    "emoemcmenpro:mcw_mangrove_glass_door": {
+      "textures": "textures/items/macaw/mangrove_glass_door"
+    },
+    "emoemcmenpro:mcw_mangrove_japanese2_door": {
+      "textures": "textures/items/macaw/mangrove_japanese2_door"
+    },
+    "emoemcmenpro:mcw_mangrove_japanese_door": {
+      "textures": "textures/items/macaw/mangrove_japanese_door"
+    },
+    "emoemcmenpro:mcw_mangrove_modern_door": {
+      "textures": "textures/items/macaw/mangrove_modern_door"
+    },
+    "emoemcmenpro:mcw_mangrove_mystic_door": {
+      "textures": "textures/items/macaw/mangrove_mystic_door"
+    },
+    "emoemcmenpro:mcw_mangrove_nether_door": {
+      "textures": "textures/items/macaw/mangrove_nether_door"
+    },
+    "emoemcmenpro:mcw_mangrove_paper_door": {
+      "textures": "textures/items/macaw/mangrove_paper_door"
+    },
+    "emoemcmenpro:mcw_mangrove_stable_door": {
+      "textures": "textures/items/macaw/mangrove_stable_door"
+    },
+    "emoemcmenpro:mcw_mangrove_stable_head_door": {
+      "textures": "textures/items/macaw/mangrove_stable_head_door"
+    },
+    "emoemcmenpro:mcw_mangrove_tropical_door": {
+      "textures": "textures/items/macaw/mangrove_tropical_door"
+    },
+    "emoemcmenpro:mcw_mangrove_waffle_door": {
+      "textures": "textures/items/macaw/mangrove_waffle_door"
+    },
+    "emoemcmenpro:mcw_mangrove_western_door": {
+      "textures": "textures/items/macaw/mangrove_western_door"
+    },
+    "emoemcmenpro:mcw_mangrove_whispering_door": {
+      "textures": "textures/items/macaw/mangrove_whispering_door"
+    },
+    "emoemcmenpro:mcw_metal_door": {
+      "textures": "textures/items/macaw/metal_door"
+    },
+    "emoemcmenpro:mcw_metal_hospital_door": {
+      "textures": "textures/items/macaw/metal_hospital_door"
+    },
+    "emoemcmenpro:mcw_metal_reinforced_door": {
+      "textures": "textures/items/macaw/metal_reinforced_door"
+    },
+    "emoemcmenpro:mcw_metal_warning_door": {
+      "textures": "textures/items/macaw/metal_warning_door"
+    },
+    "emoemcmenpro:mcw_metal_windowed_door": {
+      "textures": "textures/items/macaw/metal_windowed_door"
+    },
+    "emoemcmenpro:mcw_oak_bamboo_door": {
+      "textures": "textures/items/macaw/oak_bamboo_door"
+    },
+    "emoemcmenpro:mcw_oak_bark_glass_door": {
+      "textures": "textures/items/macaw/oak_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_oak_barn_door": {
+      "textures": "textures/items/macaw/oak_barn_door"
+    },
+    "emoemcmenpro:mcw_oak_barn_glass_door": {
+      "textures": "textures/items/macaw/oak_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_oak_beach_door": {
+      "textures": "textures/items/macaw/oak_beach_door"
+    },
+    "emoemcmenpro:mcw_oak_cottage_door": {
+      "textures": "textures/items/macaw/oak_cottage_door"
+    },
+    "emoemcmenpro:mcw_oak_four_panel_door": {
+      "textures": "textures/items/macaw/oak_four_panel_door"
+    },
+    "emoemcmenpro:mcw_oak_glass_door": {
+      "textures": "textures/items/macaw/oak_glass_door"
+    },
+    "emoemcmenpro:mcw_oak_japanese2_door": {
+      "textures": "textures/items/macaw/oak_japanese2_door"
+    },
+    "emoemcmenpro:mcw_oak_japanese_door": {
+      "textures": "textures/items/macaw/oak_japanese_door"
+    },
+    "emoemcmenpro:mcw_oak_modern_door": {
+      "textures": "textures/items/macaw/oak_modern_door"
+    },
+    "emoemcmenpro:mcw_oak_mystic_door": {
+      "textures": "textures/items/macaw/oak_mystic_door"
+    },
+    "emoemcmenpro:mcw_oak_nether_door": {
+      "textures": "textures/items/macaw/oak_nether_door"
+    },
+    "emoemcmenpro:mcw_oak_paper_door": {
+      "textures": "textures/items/macaw/oak_paper_door"
+    },
+    "emoemcmenpro:mcw_oak_stable_door": {
+      "textures": "textures/items/macaw/oak_stable_door"
+    },
+    "emoemcmenpro:mcw_oak_stable_head_door": {
+      "textures": "textures/items/macaw/oak_stable_head_door"
+    },
+    "emoemcmenpro:mcw_oak_swamp_door": {
+      "textures": "textures/items/macaw/oak_swamp_door"
+    },
+    "emoemcmenpro:mcw_oak_tropical_door": {
+      "textures": "textures/items/macaw/oak_tropical_door"
+    },
+    "emoemcmenpro:mcw_oak_waffle_door": {
+      "textures": "textures/items/macaw/oak_waffle_door"
+    },
+    "emoemcmenpro:mcw_oak_western_door": {
+      "textures": "textures/items/macaw/oak_western_door"
+    },
+    "emoemcmenpro:mcw_oak_whispering_door": {
+      "textures": "textures/items/macaw/oak_whispering_door"
+    },
+    "emoemcmenpro:mcw_sliding_glass_door": {
+      "textures": "textures/items/macaw/sliding_glass_door"
+    },
+    "emoemcmenpro:mcw_spruce_bamboo_door": {
+      "textures": "textures/items/macaw/spruce_bamboo_door"
+    },
+    "emoemcmenpro:mcw_spruce_bark_glass_door": {
+      "textures": "textures/items/macaw/spruce_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_spruce_barn_door": {
+      "textures": "textures/items/macaw/spruce_barn_door"
+    },
+    "emoemcmenpro:mcw_spruce_barn_glass_door": {
+      "textures": "textures/items/macaw/spruce_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_spruce_beach_door": {
+      "textures": "textures/items/macaw/spruce_beach_door"
+    },
+    "emoemcmenpro:mcw_spruce_classic_door": {
+      "textures": "textures/items/macaw/spruce_classic_door"
+    },
+    "emoemcmenpro:mcw_spruce_four_panel_door": {
+      "textures": "textures/items/macaw/spruce_four_panel_door"
+    },
+    "emoemcmenpro:mcw_spruce_glass_door": {
+      "textures": "textures/items/macaw/spruce_glass_door"
+    },
+    "emoemcmenpro:mcw_spruce_japanese2_door": {
+      "textures": "textures/items/macaw/spruce_japanese2_door"
+    },
+    "emoemcmenpro:mcw_spruce_japanese_door": {
+      "textures": "textures/items/macaw/spruce_japanese_door"
+    },
+    "emoemcmenpro:mcw_spruce_modern_door": {
+      "textures": "textures/items/macaw/spruce_modern_door"
+    },
+    "emoemcmenpro:mcw_spruce_mystic_door": {
+      "textures": "textures/items/macaw/spruce_mystic_door"
+    },
+    "emoemcmenpro:mcw_spruce_nether_door": {
+      "textures": "textures/items/macaw/spruce_nether_door"
+    },
+    "emoemcmenpro:mcw_spruce_paper_door": {
+      "textures": "textures/items/macaw/spruce_paper_door"
+    },
+    "emoemcmenpro:mcw_spruce_stable_door": {
+      "textures": "textures/items/macaw/spruce_stable_door"
+    },
+    "emoemcmenpro:mcw_spruce_stable_head_door": {
+      "textures": "textures/items/macaw/spruce_stable_head_door"
+    },
+    "emoemcmenpro:mcw_spruce_swamp_door": {
+      "textures": "textures/items/macaw/spruce_swamp_door"
+    },
+    "emoemcmenpro:mcw_spruce_tropical_door": {
+      "textures": "textures/items/macaw/spruce_tropical_door"
+    },
+    "emoemcmenpro:mcw_spruce_waffle_door": {
+      "textures": "textures/items/macaw/spruce_waffle_door"
+    },
+    "emoemcmenpro:mcw_spruce_western_door": {
+      "textures": "textures/items/macaw/spruce_western_door"
+    },
+    "emoemcmenpro:mcw_spruce_whispering_door": {
+      "textures": "textures/items/macaw/spruce_whispering_door"
+    },
+    "emoemcmenpro:mcw_store_door": {
+      "textures": "textures/items/macaw/store_door"
+    },
+    "emoemcmenpro:mcw_warped_bamboo_door": {
+      "textures": "textures/items/macaw/warped_bamboo_door"
+    },
+    "emoemcmenpro:mcw_warped_barn_door": {
+      "textures": "textures/items/macaw/warped_barn_door"
+    },
+    "emoemcmenpro:mcw_warped_barn_glass_door": {
+      "textures": "textures/items/macaw/warped_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_warped_beach_door": {
+      "textures": "textures/items/macaw/warped_beach_door"
+    },
+    "emoemcmenpro:mcw_warped_classic_door": {
+      "textures": "textures/items/macaw/warped_classic_door"
+    },
+    "emoemcmenpro:mcw_warped_cottage_door": {
+      "textures": "textures/items/macaw/warped_cottage_door"
+    },
+    "emoemcmenpro:mcw_warped_four_panel_door": {
+      "textures": "textures/items/macaw/warped_four_panel_door"
+    },
+    "emoemcmenpro:mcw_warped_glass_door": {
+      "textures": "textures/items/macaw/warped_glass_door"
+    },
+    "emoemcmenpro:mcw_warped_japanese2_door": {
+      "textures": "textures/items/macaw/warped_japanese2_door"
+    },
+    "emoemcmenpro:mcw_warped_japanese_door": {
+      "textures": "textures/items/macaw/warped_japanese_door"
+    },
+    "emoemcmenpro:mcw_warped_modern_door": {
+      "textures": "textures/items/macaw/warped_modern_door"
+    },
+    "emoemcmenpro:mcw_warped_nether_door": {
+      "textures": "textures/items/macaw/warped_nether_door"
+    },
+    "emoemcmenpro:mcw_warped_paper_door": {
+      "textures": "textures/items/macaw/warped_paper_door"
+    },
+    "emoemcmenpro:mcw_warped_stable_door": {
+      "textures": "textures/items/macaw/warped_stable_door"
+    },
+    "emoemcmenpro:mcw_warped_stable_head_door": {
+      "textures": "textures/items/macaw/warped_stable_head_door"
+    },
+    "emoemcmenpro:mcw_warped_stem_glass_door": {
+      "textures": "textures/items/macaw/warped_stem_glass_door"
+    },
+    "emoemcmenpro:mcw_warped_swamp_door": {
+      "textures": "textures/items/macaw/warped_swamp_door"
+    },
+    "emoemcmenpro:mcw_warped_tropical_door": {
+      "textures": "textures/items/macaw/warped_tropical_door"
+    },
+    "emoemcmenpro:mcw_warped_waffle_door": {
+      "textures": "textures/items/macaw/warped_waffle_door"
+    },
+    "emoemcmenpro:mcw_warped_western_door": {
+      "textures": "textures/items/macaw/warped_western_door"
+    },
+    "emoemcmenpro:mcw_warped_whispering_door": {
+      "textures": "textures/items/macaw/warped_whispering_door"
+    },
+    "emoemcmenpro:mcw_print_acacia": {
+      "textures": "textures/items/macaw/print_acacia"
+    },
+    "emoemcmenpro:mcw_print_bamboo": {
+      "textures": "textures/items/macaw/print_bamboo"
+    },
+    "emoemcmenpro:mcw_print_birch": {
+      "textures": "textures/items/macaw/print_birch"
+    },
+    "emoemcmenpro:mcw_print_dark_oak": {
+      "textures": "textures/items/macaw/print_dark_oak"
+    },
+    "emoemcmenpro:mcw_print_jungle": {
+      "textures": "textures/items/macaw/print_jungle"
+    },
+    "emoemcmenpro:mcw_print_mystic": {
+      "textures": "textures/items/macaw/print_mystic"
+    },
+    "emoemcmenpro:mcw_print_nether": {
+      "textures": "textures/items/macaw/print_nether"
+    },
+    "emoemcmenpro:mcw_print_oak": {
+      "textures": "textures/items/macaw/print_oak"
+    },
+    "emoemcmenpro:mcw_print_spruce": {
+      "textures": "textures/items/macaw/print_spruce"
+    },
+    "emoemcmenpro:mcw_print_swamp": {
+      "textures": "textures/items/macaw/print_swamp"
+    },
+    "emoemcmenpro:mcw_print_waffle": {
+      "textures": "textures/items/macaw/print_waffle"
+    },
+    "emoemcmenpro:mcw_print_whispering": {
+      "textures": "textures/items/macaw/print_whispering"
+    },
+    "emoemcmenpro:mt_trapdoor_frame": {
+      "textures": "textures/items/moretrapdoor/trapdoor_frame"
+    }
+  }
+}

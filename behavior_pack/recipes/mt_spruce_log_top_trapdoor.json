@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emoemcmenpro:mt_spruce_log_top_trapdoor"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emoemcmenpro:mt_spruce_log_top_trapdoor",
+      "count": 3
+    },
+    "pattern": [
+      "H H",
+      " S ",
+      "   "
+    ],
+    "key": {
+      "S": {
+        "item": "emoemcmenpro:mt_trapdoor_frame"
+      },
+      "H": {
+        "item": "minecraft:spruce_log"
+      }
+    }
+  }
+}

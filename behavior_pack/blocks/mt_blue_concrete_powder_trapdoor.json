@@ -1,0 +1,640 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "emoemcmenpro:mt_blue_concrete_powder_trapdoor",
+      "category": "glass_doors",
+      "states": {
+        "emoemcmenpro:facing": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "emoemcmenpro:open": [
+          0,
+          1
+        ],
+        "emoemcmenpro:powered": [
+          0,
+          1
+        ],
+        "emoemcmenpro:half": [
+          0,
+          1
+        ]
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.moretrapdoor.0_0_0",
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          3,
+          16
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          3,
+          16
+        ]
+      },
+      "netease:pathable": {
+        "value": false
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "emoemcmenpro:mt_blue_concrete_powder_trapdoor",
+          "render_method": "alpha_test_single_sided",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:item_visual": {
+        "geometry": "geometry.moretrapdoor.0_0_0",
+        "material_instances": {
+          "*": {
+            "texture": "emoemcmenpro:mt_blue_concrete_powder_trapdoor",
+            "render_method": "alpha_test_single_sided",
+            "ambient_occlusion": false
+          }
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.45
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.3
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:light_emission": 0,
+      "minecraft:friction": 0.6,
+      "minecraft:loot": "loot_tables/empty.json",
+      "netease:listen_block_remove": {
+        "value": true
+      },
+      "netease:neighborchanged_sendto_script": {
+        "value": true
+      },
+      "netease:redstone": {
+        "type": "consumer",
+        "strength": 0
+      },
+      "netease:redstone_property": {
+        "value": "break_on_push"
+      },
+      "netease:solid": {
+        "value": false
+      },
+      "netease:water_source": {
+        "value": true
+      },
+      "netease:tier": {
+        "digger": "pickaxe",
+        "level": 0,
+        "destroy_special": false
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 0 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:half') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.0_0_0",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 0 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:half') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.0_0_1",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              13,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              13,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 0 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:half') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.0_1_0",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 0 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:half') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.0_1_1",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 1 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:half') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.1_0_0",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 1 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:half') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.1_0_1",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              13,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              13,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 1 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:half') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.1_1_0",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 1 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:half') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.1_1_1",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 2 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:half') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.2_0_0",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 2 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:half') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.2_0_1",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              13,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              13,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 2 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:half') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.2_1_0",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 2 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:half') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.2_1_1",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 3 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:half') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.3_0_0",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 3 && q.block_state('emoemcmenpro:open') == 0 && q.block_state('emoemcmenpro:half') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.3_0_1",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              13,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              13,
+              -8
+            ],
+            "size": [
+              16,
+              3,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": false
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 3 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:half') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.3_1_0",
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('emoemcmenpro:facing') == 3 && q.block_state('emoemcmenpro:open') == 1 && q.block_state('emoemcmenpro:half') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.moretrapdoor.3_1_1",
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -8
+            ],
+            "size": [
+              3,
+              16,
+              16
+            ]
+          },
+          "netease:pathable": {
+            "value": true
+          }
+        }
+      }
+    ]
+  }
+}

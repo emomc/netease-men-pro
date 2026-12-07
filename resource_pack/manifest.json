@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Men Pro: Glass Doors, Macaw's Doors, More Trapdoor. LOCAL TEST; More Trapdoor redistribution requires permission.",
+    "min_engine_version": [
+      1,
+      21,
+      60
+    ],
+    "name": "Men Pro - Resources",
+    "uuid": "30752ee7-e9db-4dbc-9b73-d2305e2cd70e",
+    "version": [
+      1,
+      2,
+      12
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "2bcf39cd-088a-4277-9043-6eb12ad2f633",
+      "version": [
+        1,
+        2,
+        12
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "kyrptonaught",
+      "thefirethirteen",
+      "Sketch Macaw",
+      "Sketch Peachy",
+      "00theblackwolf00"
+    ],
+    "url": "https://github.com/kyrptonaught/Glass-Doors"
+  }
+}

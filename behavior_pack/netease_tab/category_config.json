@@ -1,0 +1,10 @@
+{
+  "category": [
+    {
+      "name": "glass_doors",
+      "labelText": "itemCategory.name.glass_doors",
+      "icon": "textures/ui/glass_doors_tab",
+      "sort_by_identifier": false
+    }
+  ]
+}

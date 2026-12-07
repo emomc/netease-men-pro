@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emoemcmenpro:mcw_birch_japanese_door"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "BB",
+      "BB",
+      "AA"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:birch_planks"
+      },
+      "B": {
+        "item": "minecraft:paper"
+      }
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emoemcmenpro:mcw_birch_japanese_door",
+      "count": 3
+    }
+  }
+}

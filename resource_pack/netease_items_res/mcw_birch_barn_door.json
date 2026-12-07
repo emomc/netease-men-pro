@@ -1,0 +1,11 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emoemcmenpro:mcw_birch_barn_door"
+    },
+    "components": {
+      "minecraft:icon": "emoemcmenpro:mcw_birch_barn_door"
+    }
+  }
+}

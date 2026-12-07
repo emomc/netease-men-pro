@@ -1,0 +1,11 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emoemcmenpro:mt_trapdoor_frame"
+    },
+    "components": {
+      "minecraft:icon": "emoemcmenpro:mt_trapdoor_frame"
+    }
+  }
+}

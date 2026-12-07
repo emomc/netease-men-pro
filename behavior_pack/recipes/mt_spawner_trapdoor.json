@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emoemcmenpro:mt_spawner_trapdoor"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emoemcmenpro:mt_spawner_trapdoor",
+      "count": 3
+    },
+    "pattern": [
+      "III",
+      "ISI",
+      "III"
+    ],
+    "key": {
+      "S": {
+        "item": "emoemcmenpro:mt_trapdoor_frame"
+      },
+      "I": {
+        "item": "minecraft:iron_ingot"
+      }
+    }
+  }
+}

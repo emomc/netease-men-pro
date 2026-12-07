@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "emoemcmenpro:oak_glasstrapdoor_reverse"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "ingredients": [
+      {
+        "item": "emoemcmenpro:oak_glasstrapdoor"
+      }
+    ],
+    "result": {
+      "item": "minecraft:trapdoor",
+      "count": 1
+    }
+  }
+}

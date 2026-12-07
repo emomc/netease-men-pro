@@ -1,0 +1,17 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "emoemcmenpro.macaw.garage": {
+      "category": "block",
+      "sounds": [
+        "sounds/macaw/garage"
+      ]
+    },
+    "emoemcmenpro.macaw.shoji": {
+      "category": "block",
+      "sounds": [
+        "sounds/macaw/shoji"
+      ]
+    }
+  }
+}

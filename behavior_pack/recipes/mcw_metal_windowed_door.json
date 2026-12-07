@@ -1,0 +1,30 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emoemcmenpro:mcw_metal_windowed_door"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "B",
+      "A"
+    ],
+    "key": {
+      "B": {
+        "item": "minecraft:glass_pane"
+      },
+      "A": {
+        "item": "emoemcmenpro:mcw_metal_door"
+      }
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emoemcmenpro:mcw_metal_windowed_door",
+      "count": 1
+    }
+  }
+}

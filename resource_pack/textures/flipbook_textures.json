@@ -1,0 +1,81 @@
+[
+  {
+    "flipbook_texture": "textures/blocks/campfire",
+    "atlas_tile": "emoemcmenpro:mt_campfire_fire_trapdoor",
+    "ticks_per_frame": 2
+  },
+  {
+    "flipbook_texture": "textures/blocks/huge_fungus/crimson_log_side",
+    "atlas_tile": "emoemcmenpro:mt_crimson_stem_trapdoor",
+    "ticks_per_frame": 15
+  },
+  {
+    "flipbook_texture": "textures/blocks/lava_flow",
+    "atlas_tile": "emoemcmenpro:mt_lava_flow_trapdoor",
+    "ticks_per_frame": 10,
+    "replicate": 2
+  },
+  {
+    "flipbook_texture": "textures/blocks/lava_still",
+    "atlas_tile": "emoemcmenpro:mt_lava_still_trapdoor",
+    "ticks_per_frame": 16
+  },
+  {
+    "flipbook_texture": "textures/blocks/magma",
+    "atlas_tile": "emoemcmenpro:mt_magma_trapdoor",
+    "ticks_per_frame": 10
+  },
+  {
+    "flipbook_texture": "textures/blocks/portal",
+    "atlas_tile": "emoemcmenpro:mt_nether_portal_trapdoor"
+  },
+  {
+    "flipbook_texture": "textures/blocks/prismarine_rough",
+    "atlas_tile": "emoemcmenpro:mt_prismarine_trapdoor",
+    "ticks_per_frame": 300,
+    "frames": [
+      0,
+      1,
+      0,
+      2,
+      0,
+      3,
+      0,
+      1,
+      2,
+      1,
+      3,
+      1,
+      0,
+      2,
+      1,
+      2,
+      3,
+      2,
+      0,
+      3,
+      1,
+      3
+    ]
+  },
+  {
+    "flipbook_texture": "textures/blocks/sculk",
+    "atlas_tile": "emoemcmenpro:mt_sculk_trapdoor",
+    "ticks_per_frame": 20
+  },
+  {
+    "flipbook_texture": "textures/blocks/sea_lantern",
+    "atlas_tile": "emoemcmenpro:mt_sea_lantern_trapdoor",
+    "ticks_per_frame": 5
+  },
+  {
+    "flipbook_texture": "textures/blocks/soul_campfire",
+    "atlas_tile": "emoemcmenpro:mt_soul_campfire_fire_trapdoor",
+    "ticks_per_frame": 2
+  },
+  {
+    "flipbook_texture": "textures/blocks/huge_fungus/warped_stem_side",
+    "atlas_tile": "emoemcmenpro:mt_warped_stem_trapdoor",
+    "ticks_per_frame": 15
+  }
+]

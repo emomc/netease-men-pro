@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emoemcmenpro:mt_s_trapdoor"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emoemcmenpro:mt_s_trapdoor",
+      "count": 3
+    },
+    "pattern": [
+      "HHH",
+      "HHH",
+      "HHH"
+    ],
+    "key": {
+      "H": {
+        "item": "emoemcmenpro:mt_trapdoor_frame"
+      }
+    }
+  }
+}

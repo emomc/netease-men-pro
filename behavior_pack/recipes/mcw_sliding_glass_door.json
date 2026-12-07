@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emoemcmenpro:mcw_sliding_glass_door"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "BA",
+      "BA",
+      "BA"
+    ],
+    "key": {
+      "B": {
+        "item": "minecraft:iron_ingot"
+      },
+      "A": {
+        "item": "minecraft:glass_pane"
+      }
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emoemcmenpro:mcw_sliding_glass_door",
+      "count": 2
+    }
+  }
+}

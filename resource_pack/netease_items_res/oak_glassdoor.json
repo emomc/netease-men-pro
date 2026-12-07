@@ -1,0 +1,11 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emoemcmenpro:oak_glassdoor"
+    },
+    "components": {
+      "minecraft:icon": "emoemcmenpro:oak_glassdoor"
+    }
+  }
+}

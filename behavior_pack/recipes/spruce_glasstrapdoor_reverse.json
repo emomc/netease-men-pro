@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "emoemcmenpro:spruce_glasstrapdoor_reverse"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "ingredients": [
+      {
+        "item": "emoemcmenpro:spruce_glasstrapdoor"
+      }
+    ],
+    "result": {
+      "item": "minecraft:spruce_trapdoor",
+      "count": 1
+    }
+  }
+}

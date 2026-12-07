@@ -1,0 +1,1721 @@
+{
+  "resource_pack_name": "men_pro",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "emoemcmenpro:oak_glassdoor": {
+      "textures": "textures/blocks/glass_doors/oak_glassdoor"
+    },
+    "emoemcmenpro:oak_glasstrapdoor": {
+      "textures": "textures/blocks/glass_doors/oak_glasstrapdoor"
+    },
+    "emoemcmenpro:spruce_glassdoor": {
+      "textures": "textures/blocks/glass_doors/spruce_glassdoor"
+    },
+    "emoemcmenpro:spruce_glasstrapdoor": {
+      "textures": "textures/blocks/glass_doors/spruce_glasstrapdoor"
+    },
+    "emoemcmenpro:birch_glassdoor": {
+      "textures": "textures/blocks/glass_doors/birch_glassdoor"
+    },
+    "emoemcmenpro:birch_glasstrapdoor": {
+      "textures": "textures/blocks/glass_doors/birch_glasstrapdoor"
+    },
+    "emoemcmenpro:jungle_glassdoor": {
+      "textures": "textures/blocks/glass_doors/jungle_glassdoor"
+    },
+    "emoemcmenpro:jungle_glasstrapdoor": {
+      "textures": "textures/blocks/glass_doors/jungle_glasstrapdoor"
+    },
+    "emoemcmenpro:acacia_glassdoor": {
+      "textures": "textures/blocks/glass_doors/acacia_glassdoor"
+    },
+    "emoemcmenpro:acacia_glasstrapdoor": {
+      "textures": "textures/blocks/glass_doors/acacia_glasstrapdoor"
+    },
+    "emoemcmenpro:dark_oak_glassdoor": {
+      "textures": "textures/blocks/glass_doors/dark_oak_glassdoor"
+    },
+    "emoemcmenpro:dark_oak_glasstrapdoor": {
+      "textures": "textures/blocks/glass_doors/dark_oak_glasstrapdoor"
+    },
+    "emoemcmenpro:iron_glassdoor": {
+      "textures": "textures/blocks/glass_doors/iron_glassdoor"
+    },
+    "emoemcmenpro:iron_glasstrapdoor": {
+      "textures": "textures/blocks/glass_doors/iron_glasstrapdoor"
+    },
+    "emoemcmenpro:mcw_acacia_bamboo_door": {
+      "textures": "textures/blocks/macaw/acacia_bamboo_door"
+    },
+    "emoemcmenpro:mcw_acacia_bark_glass_door": {
+      "textures": "textures/blocks/macaw/acacia_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_vanilla_acacia_log": {
+      "textures": "textures/blocks/log_acacia"
+    },
+    "emoemcmenpro:mcw_vanilla_glass": {
+      "textures": "textures/blocks/glass"
+    },
+    "emoemcmenpro:mcw_acacia_barn_door": {
+      "textures": "textures/blocks/macaw/acacia_barn_door"
+    },
+    "emoemcmenpro:mcw_acacia_barn_glass_door": {
+      "textures": "textures/blocks/macaw/acacia_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_acacia_beach_door": {
+      "textures": "textures/blocks/macaw/acacia_beach_door"
+    },
+    "emoemcmenpro:mcw_acacia_classic_door": {
+      "textures": "textures/blocks/macaw/acacia_classic_door"
+    },
+    "emoemcmenpro:mcw_acacia_cottage_door": {
+      "textures": "textures/blocks/macaw/acacia_cottage_door"
+    },
+    "emoemcmenpro:mcw_acacia_four_panel_door": {
+      "textures": "textures/blocks/macaw/acacia_four_panel_door"
+    },
+    "emoemcmenpro:mcw_acacia_glass_door": {
+      "textures": "textures/blocks/macaw/acacia_glass_door"
+    },
+    "emoemcmenpro:mcw_acacia_japanese2_door": {
+      "textures": "textures/blocks/macaw/acacia_japanese2_door"
+    },
+    "emoemcmenpro:mcw_acacia_japanese_door": {
+      "textures": "textures/blocks/macaw/acacia_japanese_door"
+    },
+    "emoemcmenpro:mcw_acacia_modern_door": {
+      "textures": "textures/blocks/macaw/acacia_modern_door"
+    },
+    "emoemcmenpro:mcw_acacia_mystic_door": {
+      "textures": "textures/blocks/macaw/acacia_mystic_door"
+    },
+    "emoemcmenpro:mcw_acacia_nether_door": {
+      "textures": "textures/blocks/macaw/acacia_nether_door"
+    },
+    "emoemcmenpro:mcw_acacia_paper_door": {
+      "textures": "textures/blocks/macaw/acacia_paper_door"
+    },
+    "emoemcmenpro:mcw_acacia_stable_door": {
+      "textures": "textures/blocks/macaw/acacia_stable_door"
+    },
+    "emoemcmenpro:mcw_acacia_stable_head_door": {
+      "textures": "textures/blocks/macaw/acacia_stable_head_door"
+    },
+    "emoemcmenpro:mcw_acacia_swamp_door": {
+      "textures": "textures/blocks/macaw/acacia_swamp_door"
+    },
+    "emoemcmenpro:mcw_acacia_waffle_door": {
+      "textures": "textures/blocks/macaw/acacia_waffle_door"
+    },
+    "emoemcmenpro:mcw_acacia_western_door": {
+      "textures": "textures/blocks/macaw/acacia_western_door"
+    },
+    "emoemcmenpro:mcw_acacia_whispering_door": {
+      "textures": "textures/blocks/macaw/acacia_whispering_door"
+    },
+    "emoemcmenpro:mcw_bamboo_bark_glass_door": {
+      "textures": "textures/blocks/macaw/bamboo_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_bamboo_barn_door": {
+      "textures": "textures/blocks/macaw/bamboo_barn_door"
+    },
+    "emoemcmenpro:mcw_bamboo_barn_glass_door": {
+      "textures": "textures/blocks/macaw/bamboo_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_bamboo_beach_door": {
+      "textures": "textures/blocks/macaw/bamboo_beach_door"
+    },
+    "emoemcmenpro:mcw_bamboo_classic_door": {
+      "textures": "textures/blocks/macaw/bamboo_classic_door"
+    },
+    "emoemcmenpro:mcw_bamboo_cottage_door": {
+      "textures": "textures/blocks/macaw/bamboo_cottage_door"
+    },
+    "emoemcmenpro:mcw_bamboo_four_panel_door": {
+      "textures": "textures/blocks/macaw/bamboo_four_panel_door"
+    },
+    "emoemcmenpro:mcw_bamboo_glass_door": {
+      "textures": "textures/blocks/macaw/bamboo_glass_door"
+    },
+    "emoemcmenpro:mcw_bamboo_japanese2_door": {
+      "textures": "textures/blocks/macaw/bamboo_japanese2_door"
+    },
+    "emoemcmenpro:mcw_bamboo_japanese_door": {
+      "textures": "textures/blocks/macaw/bamboo_japanese_door"
+    },
+    "emoemcmenpro:mcw_bamboo_modern_door": {
+      "textures": "textures/blocks/macaw/bamboo_modern_door"
+    },
+    "emoemcmenpro:mcw_bamboo_mystic_door": {
+      "textures": "textures/blocks/macaw/bamboo_mystic_door"
+    },
+    "emoemcmenpro:mcw_bamboo_nether_door": {
+      "textures": "textures/blocks/macaw/bamboo_nether_door"
+    },
+    "emoemcmenpro:mcw_bamboo_paper_door": {
+      "textures": "textures/blocks/macaw/bamboo_paper_door"
+    },
+    "emoemcmenpro:mcw_bamboo_stable_door": {
+      "textures": "textures/blocks/macaw/bamboo_stable_door"
+    },
+    "emoemcmenpro:mcw_bamboo_stable_head_door": {
+      "textures": "textures/blocks/macaw/bamboo_stable_head_door"
+    },
+    "emoemcmenpro:mcw_bamboo_swamp_door": {
+      "textures": "textures/blocks/macaw/bamboo_swamp_door"
+    },
+    "emoemcmenpro:mcw_bamboo_tropical_door": {
+      "textures": "textures/blocks/macaw/bamboo_tropical_door"
+    },
+    "emoemcmenpro:mcw_bamboo_waffle_door": {
+      "textures": "textures/blocks/macaw/bamboo_waffle_door"
+    },
+    "emoemcmenpro:mcw_bamboo_western_door": {
+      "textures": "textures/blocks/macaw/bamboo_western_door"
+    },
+    "emoemcmenpro:mcw_bamboo_whispering_door": {
+      "textures": "textures/blocks/macaw/bamboo_whispering_door"
+    },
+    "emoemcmenpro:mcw_birch_bamboo_door": {
+      "textures": "textures/blocks/macaw/birch_bamboo_door"
+    },
+    "emoemcmenpro:mcw_birch_bark_glass_door": {
+      "textures": "textures/blocks/macaw/birch_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_vanilla_birch_log": {
+      "textures": "textures/blocks/log_birch"
+    },
+    "emoemcmenpro:mcw_birch_barn_door": {
+      "textures": "textures/blocks/macaw/birch_barn_door"
+    },
+    "emoemcmenpro:mcw_birch_barn_glass_door": {
+      "textures": "textures/blocks/macaw/birch_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_birch_beach_door": {
+      "textures": "textures/blocks/macaw/birch_beach_door"
+    },
+    "emoemcmenpro:mcw_birch_classic_door": {
+      "textures": "textures/blocks/macaw/birch_classic_door"
+    },
+    "emoemcmenpro:mcw_birch_cottage_door": {
+      "textures": "textures/blocks/macaw/birch_cottage_door"
+    },
+    "emoemcmenpro:mcw_birch_four_panel_door": {
+      "textures": "textures/blocks/macaw/birch_four_panel_door"
+    },
+    "emoemcmenpro:mcw_birch_glass_door": {
+      "textures": "textures/blocks/macaw/birch_glass_door"
+    },
+    "emoemcmenpro:mcw_birch_japanese2_door": {
+      "textures": "textures/blocks/macaw/birch_japanese2_door"
+    },
+    "emoemcmenpro:mcw_birch_japanese_door": {
+      "textures": "textures/blocks/macaw/birch_japanese_door"
+    },
+    "emoemcmenpro:mcw_birch_modern_door": {
+      "textures": "textures/blocks/macaw/birch_modern_door"
+    },
+    "emoemcmenpro:mcw_birch_mystic_door": {
+      "textures": "textures/blocks/macaw/birch_mystic_door"
+    },
+    "emoemcmenpro:mcw_birch_nether_door": {
+      "textures": "textures/blocks/macaw/birch_nether_door"
+    },
+    "emoemcmenpro:mcw_birch_stable_door": {
+      "textures": "textures/blocks/macaw/birch_stable_door"
+    },
+    "emoemcmenpro:mcw_birch_stable_head_door": {
+      "textures": "textures/blocks/macaw/birch_stable_head_door"
+    },
+    "emoemcmenpro:mcw_birch_swamp_door": {
+      "textures": "textures/blocks/macaw/birch_swamp_door"
+    },
+    "emoemcmenpro:mcw_birch_tropical_door": {
+      "textures": "textures/blocks/macaw/birch_tropical_door"
+    },
+    "emoemcmenpro:mcw_birch_waffle_door": {
+      "textures": "textures/blocks/macaw/birch_waffle_door"
+    },
+    "emoemcmenpro:mcw_birch_western_door": {
+      "textures": "textures/blocks/macaw/birch_western_door"
+    },
+    "emoemcmenpro:mcw_birch_whispering_door": {
+      "textures": "textures/blocks/macaw/birch_whispering_door"
+    },
+    "emoemcmenpro:mcw_cherry_bamboo_door": {
+      "textures": "textures/blocks/macaw/cherry_bamboo_door"
+    },
+    "emoemcmenpro:mcw_cherry_bark_glass_door": {
+      "textures": "textures/blocks/macaw/cherry_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_vanilla_cherry_log": {
+      "textures": "textures/blocks/cherry_log_side"
+    },
+    "emoemcmenpro:mcw_cherry_barn_door": {
+      "textures": "textures/blocks/macaw/cherry_barn_door"
+    },
+    "emoemcmenpro:mcw_cherry_barn_glass_door": {
+      "textures": "textures/blocks/macaw/cherry_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_cherry_beach_door": {
+      "textures": "textures/blocks/macaw/cherry_beach_door"
+    },
+    "emoemcmenpro:mcw_cherry_classic_door": {
+      "textures": "textures/blocks/macaw/cherry_classic_door"
+    },
+    "emoemcmenpro:mcw_cherry_cottage_door": {
+      "textures": "textures/blocks/macaw/cherry_cottage_door"
+    },
+    "emoemcmenpro:mcw_cherry_four_panel_door": {
+      "textures": "textures/blocks/macaw/cherry_four_panel_door"
+    },
+    "emoemcmenpro:mcw_cherry_glass_door": {
+      "textures": "textures/blocks/macaw/cherry_glass_door"
+    },
+    "emoemcmenpro:mcw_cherry_japanese2_door": {
+      "textures": "textures/blocks/macaw/cherry_japanese2_door"
+    },
+    "emoemcmenpro:mcw_cherry_japanese_door": {
+      "textures": "textures/blocks/macaw/cherry_japanese_door"
+    },
+    "emoemcmenpro:mcw_cherry_modern_door": {
+      "textures": "textures/blocks/macaw/cherry_modern_door"
+    },
+    "emoemcmenpro:mcw_cherry_mystic_door": {
+      "textures": "textures/blocks/macaw/cherry_mystic_door"
+    },
+    "emoemcmenpro:mcw_cherry_nether_door": {
+      "textures": "textures/blocks/macaw/cherry_nether_door"
+    },
+    "emoemcmenpro:mcw_cherry_paper_door": {
+      "textures": "textures/blocks/macaw/cherry_paper_door"
+    },
+    "emoemcmenpro:mcw_cherry_stable_door": {
+      "textures": "textures/blocks/macaw/cherry_stable_door"
+    },
+    "emoemcmenpro:mcw_cherry_stable_head_door": {
+      "textures": "textures/blocks/macaw/cherry_stable_head_door"
+    },
+    "emoemcmenpro:mcw_cherry_swamp_door": {
+      "textures": "textures/blocks/macaw/cherry_swamp_door"
+    },
+    "emoemcmenpro:mcw_cherry_tropical_door": {
+      "textures": "textures/blocks/macaw/cherry_tropical_door"
+    },
+    "emoemcmenpro:mcw_cherry_waffle_door": {
+      "textures": "textures/blocks/macaw/cherry_waffle_door"
+    },
+    "emoemcmenpro:mcw_cherry_western_door": {
+      "textures": "textures/blocks/macaw/cherry_western_door"
+    },
+    "emoemcmenpro:mcw_cherry_whispering_door": {
+      "textures": "textures/blocks/macaw/cherry_whispering_door"
+    },
+    "emoemcmenpro:mcw_crimson_bamboo_door": {
+      "textures": "textures/blocks/macaw/crimson_bamboo_door"
+    },
+    "emoemcmenpro:mcw_crimson_barn_door": {
+      "textures": "textures/blocks/macaw/crimson_barn_door"
+    },
+    "emoemcmenpro:mcw_crimson_barn_glass_door": {
+      "textures": "textures/blocks/macaw/crimson_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_crimson_beach_door": {
+      "textures": "textures/blocks/macaw/crimson_beach_door"
+    },
+    "emoemcmenpro:mcw_crimson_classic_door": {
+      "textures": "textures/blocks/macaw/crimson_classic_door"
+    },
+    "emoemcmenpro:mcw_crimson_cottage_door": {
+      "textures": "textures/blocks/macaw/crimson_cottage_door"
+    },
+    "emoemcmenpro:mcw_crimson_four_panel_door": {
+      "textures": "textures/blocks/macaw/crimson_four_panel_door"
+    },
+    "emoemcmenpro:mcw_crimson_glass_door": {
+      "textures": "textures/blocks/macaw/crimson_glass_door"
+    },
+    "emoemcmenpro:mcw_crimson_japanese2_door": {
+      "textures": "textures/blocks/macaw/crimson_japanese2_door"
+    },
+    "emoemcmenpro:mcw_crimson_japanese_door": {
+      "textures": "textures/blocks/macaw/crimson_japanese_door"
+    },
+    "emoemcmenpro:mcw_crimson_modern_door": {
+      "textures": "textures/blocks/macaw/crimson_modern_door"
+    },
+    "emoemcmenpro:mcw_crimson_mystic_door": {
+      "textures": "textures/blocks/macaw/crimson_mystic_door"
+    },
+    "emoemcmenpro:mcw_crimson_paper_door": {
+      "textures": "textures/blocks/macaw/crimson_paper_door"
+    },
+    "emoemcmenpro:mcw_crimson_stable_door": {
+      "textures": "textures/blocks/macaw/crimson_stable_door"
+    },
+    "emoemcmenpro:mcw_crimson_stable_head_door": {
+      "textures": "textures/blocks/macaw/crimson_stable_head_door"
+    },
+    "emoemcmenpro:mcw_crimson_stem_glass_door": {
+      "textures": "textures/blocks/macaw/crimson_stem_glass_door"
+    },
+    "emoemcmenpro:mcw_vanilla_crimson_stem": {
+      "textures": "textures/blocks/huge_fungus/crimson_log_side"
+    },
+    "emoemcmenpro:mcw_crimson_swamp_door": {
+      "textures": "textures/blocks/macaw/crimson_swamp_door"
+    },
+    "emoemcmenpro:mcw_crimson_tropical_door": {
+      "textures": "textures/blocks/macaw/crimson_tropical_door"
+    },
+    "emoemcmenpro:mcw_crimson_waffle_door": {
+      "textures": "textures/blocks/macaw/crimson_waffle_door"
+    },
+    "emoemcmenpro:mcw_crimson_western_door": {
+      "textures": "textures/blocks/macaw/crimson_western_door"
+    },
+    "emoemcmenpro:mcw_crimson_whispering_door": {
+      "textures": "textures/blocks/macaw/crimson_whispering_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_bamboo_door": {
+      "textures": "textures/blocks/macaw/dark_oak_bamboo_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_bark_glass_door": {
+      "textures": "textures/blocks/macaw/dark_oak_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_vanilla_dark_oak_log": {
+      "textures": "textures/blocks/log_big_oak"
+    },
+    "emoemcmenpro:mcw_dark_oak_barn_door": {
+      "textures": "textures/blocks/macaw/dark_oak_barn_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_barn_glass_door": {
+      "textures": "textures/blocks/macaw/dark_oak_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_beach_door": {
+      "textures": "textures/blocks/macaw/dark_oak_beach_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_classic_door": {
+      "textures": "textures/blocks/macaw/dark_oak_classic_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_cottage_door": {
+      "textures": "textures/blocks/macaw/dark_oak_cottage_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_glass_door": {
+      "textures": "textures/blocks/macaw/dark_oak_glass_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_japanese2_door": {
+      "textures": "textures/blocks/macaw/dark_oak_japanese2_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_japanese_door": {
+      "textures": "textures/blocks/macaw/dark_oak_japanese_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_modern_door": {
+      "textures": "textures/blocks/macaw/dark_oak_modern_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_mystic_door": {
+      "textures": "textures/blocks/macaw/dark_oak_mystic_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_nether_door": {
+      "textures": "textures/blocks/macaw/dark_oak_nether_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_paper_door": {
+      "textures": "textures/blocks/macaw/dark_oak_paper_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_stable_door": {
+      "textures": "textures/blocks/macaw/dark_oak_stable_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_stable_head_door": {
+      "textures": "textures/blocks/macaw/dark_oak_stable_head_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_swamp_door": {
+      "textures": "textures/blocks/macaw/dark_oak_swamp_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_tropical_door": {
+      "textures": "textures/blocks/macaw/dark_oak_tropical_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_waffle_door": {
+      "textures": "textures/blocks/macaw/dark_oak_waffle_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_western_door": {
+      "textures": "textures/blocks/macaw/dark_oak_western_door"
+    },
+    "emoemcmenpro:mcw_dark_oak_whispering_door": {
+      "textures": "textures/blocks/macaw/dark_oak_whispering_door"
+    },
+    "emoemcmenpro:mcw_garage_black_door": {
+      "textures": "textures/blocks/macaw/garage_black_door"
+    },
+    "emoemcmenpro:mcw_garage_gray_door": {
+      "textures": "textures/blocks/macaw/garage_gray_door"
+    },
+    "emoemcmenpro:mcw_garage_silver_door": {
+      "textures": "textures/blocks/macaw/garage_silver_door"
+    },
+    "emoemcmenpro:mcw_garage_white_door": {
+      "textures": "textures/blocks/macaw/garage_white_door"
+    },
+    "emoemcmenpro:mcw_iron_portcullis": {
+      "textures": "textures/blocks/macaw/iron_portcullis"
+    },
+    "emoemcmenpro:mcw_jail_door": {
+      "textures": "textures/blocks/macaw/jail_door"
+    },
+    "emoemcmenpro:mcw_jungle_bamboo_door": {
+      "textures": "textures/blocks/macaw/jungle_bamboo_door"
+    },
+    "emoemcmenpro:mcw_jungle_bark_glass_door": {
+      "textures": "textures/blocks/macaw/jungle_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_vanilla_jungle_log": {
+      "textures": "textures/blocks/log_jungle"
+    },
+    "emoemcmenpro:mcw_jungle_barn_door": {
+      "textures": "textures/blocks/macaw/jungle_barn_door"
+    },
+    "emoemcmenpro:mcw_jungle_barn_glass_door": {
+      "textures": "textures/blocks/macaw/jungle_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_jungle_classic_door": {
+      "textures": "textures/blocks/macaw/jungle_classic_door"
+    },
+    "emoemcmenpro:mcw_jungle_cottage_door": {
+      "textures": "textures/blocks/macaw/jungle_cottage_door"
+    },
+    "emoemcmenpro:mcw_jungle_four_panel_door": {
+      "textures": "textures/blocks/macaw/jungle_four_panel_door"
+    },
+    "emoemcmenpro:mcw_jungle_glass_door": {
+      "textures": "textures/blocks/macaw/jungle_glass_door"
+    },
+    "emoemcmenpro:mcw_jungle_japanese2_door": {
+      "textures": "textures/blocks/macaw/jungle_japanese2_door"
+    },
+    "emoemcmenpro:mcw_jungle_japanese_door": {
+      "textures": "textures/blocks/macaw/jungle_japanese_door"
+    },
+    "emoemcmenpro:mcw_jungle_modern_door": {
+      "textures": "textures/blocks/macaw/jungle_modern_door"
+    },
+    "emoemcmenpro:mcw_jungle_mystic_door": {
+      "textures": "textures/blocks/macaw/jungle_mystic_door"
+    },
+    "emoemcmenpro:mcw_jungle_nether_door": {
+      "textures": "textures/blocks/macaw/jungle_nether_door"
+    },
+    "emoemcmenpro:mcw_jungle_paper_door": {
+      "textures": "textures/blocks/macaw/jungle_paper_door"
+    },
+    "emoemcmenpro:mcw_jungle_stable_door": {
+      "textures": "textures/blocks/macaw/jungle_stable_door"
+    },
+    "emoemcmenpro:mcw_jungle_stable_head_door": {
+      "textures": "textures/blocks/macaw/jungle_stable_head_door"
+    },
+    "emoemcmenpro:mcw_jungle_swamp_door": {
+      "textures": "textures/blocks/macaw/jungle_swamp_door"
+    },
+    "emoemcmenpro:mcw_jungle_tropical_door": {
+      "textures": "textures/blocks/macaw/jungle_tropical_door"
+    },
+    "emoemcmenpro:mcw_jungle_waffle_door": {
+      "textures": "textures/blocks/macaw/jungle_waffle_door"
+    },
+    "emoemcmenpro:mcw_jungle_western_door": {
+      "textures": "textures/blocks/macaw/jungle_western_door"
+    },
+    "emoemcmenpro:mcw_jungle_whispering_door": {
+      "textures": "textures/blocks/macaw/jungle_whispering_door"
+    },
+    "emoemcmenpro:mcw_mangrove_bamboo_door": {
+      "textures": "textures/blocks/macaw/mangrove_bamboo_door"
+    },
+    "emoemcmenpro:mcw_mangrove_bark_glass_door": {
+      "textures": "textures/blocks/macaw/mangrove_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_vanilla_mangrove_log": {
+      "textures": "textures/blocks/mangrove_log_side"
+    },
+    "emoemcmenpro:mcw_mangrove_barn_door": {
+      "textures": "textures/blocks/macaw/mangrove_barn_door"
+    },
+    "emoemcmenpro:mcw_mangrove_barn_glass_door": {
+      "textures": "textures/blocks/macaw/mangrove_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_mangrove_beach_door": {
+      "textures": "textures/blocks/macaw/mangrove_beach_door"
+    },
+    "emoemcmenpro:mcw_mangrove_classic_door": {
+      "textures": "textures/blocks/macaw/mangrove_classic_door"
+    },
+    "emoemcmenpro:mcw_mangrove_cottage_door": {
+      "textures": "textures/blocks/macaw/mangrove_cottage_door"
+    },
+    "emoemcmenpro:mcw_mangrove_four_panel_door": {
+      "textures": "textures/blocks/macaw/mangrove_four_panel_door"
+    },
+    "emoemcmenpro:mcw_mangrove_glass_door": {
+      "textures": "textures/blocks/macaw/mangrove_glass_door"
+    },
+    "emoemcmenpro:mcw_mangrove_japanese2_door": {
+      "textures": "textures/blocks/macaw/mangrove_japanese2_door"
+    },
+    "emoemcmenpro:mcw_mangrove_japanese_door": {
+      "textures": "textures/blocks/macaw/mangrove_japanese_door"
+    },
+    "emoemcmenpro:mcw_mangrove_modern_door": {
+      "textures": "textures/blocks/macaw/mangrove_modern_door"
+    },
+    "emoemcmenpro:mcw_mangrove_mystic_door": {
+      "textures": "textures/blocks/macaw/mangrove_mystic_door"
+    },
+    "emoemcmenpro:mcw_mangrove_nether_door": {
+      "textures": "textures/blocks/macaw/mangrove_nether_door"
+    },
+    "emoemcmenpro:mcw_mangrove_paper_door": {
+      "textures": "textures/blocks/macaw/mangrove_paper_door"
+    },
+    "emoemcmenpro:mcw_mangrove_stable_door": {
+      "textures": "textures/blocks/macaw/mangrove_stable_door"
+    },
+    "emoemcmenpro:mcw_mangrove_stable_head_door": {
+      "textures": "textures/blocks/macaw/mangrove_stable_head_door"
+    },
+    "emoemcmenpro:mcw_mangrove_tropical_door": {
+      "textures": "textures/blocks/macaw/mangrove_tropical_door"
+    },
+    "emoemcmenpro:mcw_mangrove_waffle_door": {
+      "textures": "textures/blocks/macaw/mangrove_waffle_door"
+    },
+    "emoemcmenpro:mcw_mangrove_western_door": {
+      "textures": "textures/blocks/macaw/mangrove_western_door"
+    },
+    "emoemcmenpro:mcw_mangrove_whispering_door": {
+      "textures": "textures/blocks/macaw/mangrove_whispering_door"
+    },
+    "emoemcmenpro:mcw_metal_door": {
+      "textures": "textures/blocks/macaw/metal_door"
+    },
+    "emoemcmenpro:mcw_metal_hospital_door": {
+      "textures": "textures/blocks/macaw/metal_hospital_door"
+    },
+    "emoemcmenpro:mcw_metal_reinforced_door": {
+      "textures": "textures/blocks/macaw/metal_reinforced_door"
+    },
+    "emoemcmenpro:mcw_metal_warning_door": {
+      "textures": "textures/blocks/macaw/metal_warning_door"
+    },
+    "emoemcmenpro:mcw_metal_windowed_door": {
+      "textures": "textures/blocks/macaw/metal_windowed_door"
+    },
+    "emoemcmenpro:mcw_oak_bamboo_door": {
+      "textures": "textures/blocks/macaw/oak_bamboo_door"
+    },
+    "emoemcmenpro:mcw_oak_bark_glass_door": {
+      "textures": "textures/blocks/macaw/oak_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_vanilla_oak_log": {
+      "textures": "textures/blocks/log_oak"
+    },
+    "emoemcmenpro:mcw_oak_barn_door": {
+      "textures": "textures/blocks/macaw/oak_barn_door"
+    },
+    "emoemcmenpro:mcw_oak_barn_glass_door": {
+      "textures": "textures/blocks/macaw/oak_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_oak_beach_door": {
+      "textures": "textures/blocks/macaw/oak_beach_door"
+    },
+    "emoemcmenpro:mcw_oak_cottage_door": {
+      "textures": "textures/blocks/macaw/oak_cottage_door"
+    },
+    "emoemcmenpro:mcw_oak_four_panel_door": {
+      "textures": "textures/blocks/macaw/oak_four_panel_door"
+    },
+    "emoemcmenpro:mcw_oak_glass_door": {
+      "textures": "textures/blocks/macaw/oak_glass_door"
+    },
+    "emoemcmenpro:mcw_oak_japanese2_door": {
+      "textures": "textures/blocks/macaw/oak_japanese2_door"
+    },
+    "emoemcmenpro:mcw_oak_japanese_door": {
+      "textures": "textures/blocks/macaw/oak_japanese_door"
+    },
+    "emoemcmenpro:mcw_oak_modern_door": {
+      "textures": "textures/blocks/macaw/oak_modern_door"
+    },
+    "emoemcmenpro:mcw_oak_mystic_door": {
+      "textures": "textures/blocks/macaw/oak_mystic_door"
+    },
+    "emoemcmenpro:mcw_oak_nether_door": {
+      "textures": "textures/blocks/macaw/oak_nether_door"
+    },
+    "emoemcmenpro:mcw_oak_paper_door": {
+      "textures": "textures/blocks/macaw/oak_paper_door"
+    },
+    "emoemcmenpro:mcw_oak_stable_door": {
+      "textures": "textures/blocks/macaw/oak_stable_door"
+    },
+    "emoemcmenpro:mcw_oak_stable_head_door": {
+      "textures": "textures/blocks/macaw/oak_stable_head_door"
+    },
+    "emoemcmenpro:mcw_oak_swamp_door": {
+      "textures": "textures/blocks/macaw/oak_swamp_door"
+    },
+    "emoemcmenpro:mcw_oak_tropical_door": {
+      "textures": "textures/blocks/macaw/oak_tropical_door"
+    },
+    "emoemcmenpro:mcw_oak_waffle_door": {
+      "textures": "textures/blocks/macaw/oak_waffle_door"
+    },
+    "emoemcmenpro:mcw_oak_western_door": {
+      "textures": "textures/blocks/macaw/oak_western_door"
+    },
+    "emoemcmenpro:mcw_oak_whispering_door": {
+      "textures": "textures/blocks/macaw/oak_whispering_door"
+    },
+    "emoemcmenpro:mcw_sliding_glass_door": {
+      "textures": "textures/blocks/macaw/sliding_glass_door"
+    },
+    "emoemcmenpro:mcw_spruce_bamboo_door": {
+      "textures": "textures/blocks/macaw/spruce_bamboo_door"
+    },
+    "emoemcmenpro:mcw_spruce_bark_glass_door": {
+      "textures": "textures/blocks/macaw/spruce_bark_glass_door"
+    },
+    "emoemcmenpro:mcw_vanilla_spruce_log": {
+      "textures": "textures/blocks/log_spruce"
+    },
+    "emoemcmenpro:mcw_spruce_barn_door": {
+      "textures": "textures/blocks/macaw/spruce_barn_door"
+    },
+    "emoemcmenpro:mcw_spruce_barn_glass_door": {
+      "textures": "textures/blocks/macaw/spruce_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_spruce_beach_door": {
+      "textures": "textures/blocks/macaw/spruce_beach_door"
+    },
+    "emoemcmenpro:mcw_spruce_classic_door": {
+      "textures": "textures/blocks/macaw/spruce_classic_door"
+    },
+    "emoemcmenpro:mcw_spruce_four_panel_door": {
+      "textures": "textures/blocks/macaw/spruce_four_panel_door"
+    },
+    "emoemcmenpro:mcw_spruce_glass_door": {
+      "textures": "textures/blocks/macaw/spruce_glass_door"
+    },
+    "emoemcmenpro:mcw_spruce_japanese2_door": {
+      "textures": "textures/blocks/macaw/spruce_japanese2_door"
+    },
+    "emoemcmenpro:mcw_spruce_japanese_door": {
+      "textures": "textures/blocks/macaw/spruce_japanese_door"
+    },
+    "emoemcmenpro:mcw_spruce_modern_door": {
+      "textures": "textures/blocks/macaw/spruce_modern_door"
+    },
+    "emoemcmenpro:mcw_spruce_mystic_door": {
+      "textures": "textures/blocks/macaw/spruce_mystic_door"
+    },
+    "emoemcmenpro:mcw_spruce_nether_door": {
+      "textures": "textures/blocks/macaw/spruce_nether_door"
+    },
+    "emoemcmenpro:mcw_spruce_paper_door": {
+      "textures": "textures/blocks/macaw/spruce_paper_door"
+    },
+    "emoemcmenpro:mcw_spruce_stable_door": {
+      "textures": "textures/blocks/macaw/spruce_stable_door"
+    },
+    "emoemcmenpro:mcw_spruce_stable_head_door": {
+      "textures": "textures/blocks/macaw/spruce_stable_head_door"
+    },
+    "emoemcmenpro:mcw_spruce_swamp_door": {
+      "textures": "textures/blocks/macaw/spruce_swamp_door"
+    },
+    "emoemcmenpro:mcw_spruce_tropical_door": {
+      "textures": "textures/blocks/macaw/spruce_tropical_door"
+    },
+    "emoemcmenpro:mcw_spruce_waffle_door": {
+      "textures": "textures/blocks/macaw/spruce_waffle_door"
+    },
+    "emoemcmenpro:mcw_spruce_western_door": {
+      "textures": "textures/blocks/macaw/spruce_western_door"
+    },
+    "emoemcmenpro:mcw_spruce_whispering_door": {
+      "textures": "textures/blocks/macaw/spruce_whispering_door"
+    },
+    "emoemcmenpro:mcw_store_door": {
+      "textures": "textures/blocks/macaw/store_door"
+    },
+    "emoemcmenpro:mcw_warped_bamboo_door": {
+      "textures": "textures/blocks/macaw/warped_bamboo_door"
+    },
+    "emoemcmenpro:mcw_warped_barn_door": {
+      "textures": "textures/blocks/macaw/warped_barn_door"
+    },
+    "emoemcmenpro:mcw_warped_barn_glass_door": {
+      "textures": "textures/blocks/macaw/warped_barn_glass_door"
+    },
+    "emoemcmenpro:mcw_warped_beach_door": {
+      "textures": "textures/blocks/macaw/warped_beach_door"
+    },
+    "emoemcmenpro:mcw_warped_classic_door": {
+      "textures": "textures/blocks/macaw/warped_classic_door"
+    },
+    "emoemcmenpro:mcw_warped_cottage_door": {
+      "textures": "textures/blocks/macaw/warped_cottage_door"
+    },
+    "emoemcmenpro:mcw_warped_four_panel_door": {
+      "textures": "textures/blocks/macaw/warped_four_panel_door"
+    },
+    "emoemcmenpro:mcw_warped_glass_door": {
+      "textures": "textures/blocks/macaw/warped_glass_door"
+    },
+    "emoemcmenpro:mcw_warped_japanese2_door": {
+      "textures": "textures/blocks/macaw/warped_japanese2_door"
+    },
+    "emoemcmenpro:mcw_warped_japanese_door": {
+      "textures": "textures/blocks/macaw/warped_japanese_door"
+    },
+    "emoemcmenpro:mcw_warped_modern_door": {
+      "textures": "textures/blocks/macaw/warped_modern_door"
+    },
+    "emoemcmenpro:mcw_warped_nether_door": {
+      "textures": "textures/blocks/macaw/warped_nether_door"
+    },
+    "emoemcmenpro:mcw_warped_paper_door": {
+      "textures": "textures/blocks/macaw/warped_paper_door"
+    },
+    "emoemcmenpro:mcw_warped_stable_door": {
+      "textures": "textures/blocks/macaw/warped_stable_door"
+    },
+    "emoemcmenpro:mcw_warped_stable_head_door": {
+      "textures": "textures/blocks/macaw/warped_stable_head_door"
+    },
+    "emoemcmenpro:mcw_warped_stem_glass_door": {
+      "textures": "textures/blocks/macaw/warped_stem_glass_door"
+    },
+    "emoemcmenpro:mcw_vanilla_warped_stem": {
+      "textures": "textures/blocks/huge_fungus/warped_stem_side"
+    },
+    "emoemcmenpro:mcw_warped_swamp_door": {
+      "textures": "textures/blocks/macaw/warped_swamp_door"
+    },
+    "emoemcmenpro:mcw_warped_tropical_door": {
+      "textures": "textures/blocks/macaw/warped_tropical_door"
+    },
+    "emoemcmenpro:mcw_warped_waffle_door": {
+      "textures": "textures/blocks/macaw/warped_waffle_door"
+    },
+    "emoemcmenpro:mcw_warped_western_door": {
+      "textures": "textures/blocks/macaw/warped_western_door"
+    },
+    "emoemcmenpro:mcw_warped_whispering_door": {
+      "textures": "textures/blocks/macaw/warped_whispering_door"
+    },
+    "emoemcmenpro:mcw_wooden_portcullis": {
+      "textures": "textures/blocks/macaw/wooden_portcullis"
+    },
+    "emoemcmenpro:mt_acacia_log_top_trapdoor": {
+      "textures": "textures/blocks/log_acacia_top"
+    },
+    "emoemcmenpro:mt_acacia_log_trapdoor": {
+      "textures": "textures/blocks/log_acacia"
+    },
+    "emoemcmenpro:mt_amethyst_block_trapdoor": {
+      "textures": "textures/blocks/amethyst_block"
+    },
+    "emoemcmenpro:mt_ancient_debris_side_trapdoor": {
+      "textures": "textures/blocks/ancient_debris_side"
+    },
+    "emoemcmenpro:mt_ancient_debris_top_trapdoor": {
+      "textures": "textures/blocks/ancient_debris_top"
+    },
+    "emoemcmenpro:mt_andesite_trapdoor": {
+      "textures": "textures/blocks/stone_andesite"
+    },
+    "emoemcmenpro:mt_bamboo_block_trapdoor": {
+      "textures": "textures/blocks/bamboo_block"
+    },
+    "emoemcmenpro:mt_bamboo_mosaic_trapdoor": {
+      "textures": "textures/blocks/bamboo_mosaic"
+    },
+    "emoemcmenpro:mt_basalt_side_trapdoor": {
+      "textures": "textures/blocks/basalt_side"
+    },
+    "emoemcmenpro:mt_basalt_top_trapdoor": {
+      "textures": "textures/blocks/basalt_top"
+    },
+    "emoemcmenpro:mt_bedrock_trapdoor": {
+      "textures": "textures/blocks/bedrock"
+    },
+    "emoemcmenpro:mt_bee_nest_bottom_trapdoor": {
+      "textures": "textures/blocks/bee_nest_bottom"
+    },
+    "emoemcmenpro:mt_bee_nest_front_trapdoor": {
+      "textures": "textures/blocks/bee_nest_front"
+    },
+    "emoemcmenpro:mt_bee_nest_top_trapdoor": {
+      "textures": "textures/blocks/bee_nest_top"
+    },
+    "emoemcmenpro:mt_beehive_side_trapdoor": {
+      "textures": "textures/blocks/beehive_side"
+    },
+    "emoemcmenpro:mt_birch_log_top_trapdoor": {
+      "textures": "textures/blocks/log_birch_top"
+    },
+    "emoemcmenpro:mt_birch_log_trapdoor": {
+      "textures": "textures/blocks/log_birch"
+    },
+    "emoemcmenpro:mt_black_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_black"
+    },
+    "emoemcmenpro:mt_black_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_black"
+    },
+    "emoemcmenpro:mt_black_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_black"
+    },
+    "emoemcmenpro:mt_black_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_black"
+    },
+    "emoemcmenpro:mt_black_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_black"
+    },
+    "emoemcmenpro:mt_black_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_black"
+    },
+    "emoemcmenpro:mt_blackstone_trapdoor": {
+      "textures": "textures/blocks/blackstone"
+    },
+    "emoemcmenpro:mt_blue_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_blue"
+    },
+    "emoemcmenpro:mt_blue_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_blue"
+    },
+    "emoemcmenpro:mt_blue_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_blue"
+    },
+    "emoemcmenpro:mt_blue_ice_trapdoor": {
+      "textures": "textures/blocks/blue_ice"
+    },
+    "emoemcmenpro:mt_blue_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_blue"
+    },
+    "emoemcmenpro:mt_blue_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_blue"
+    },
+    "emoemcmenpro:mt_blue_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_blue"
+    },
+    "emoemcmenpro:mt_bone_block_side_trapdoor": {
+      "textures": "textures/blocks/bone_block_side"
+    },
+    "emoemcmenpro:mt_bookshelf_trapdoor": {
+      "textures": "textures/blocks/bookshelf"
+    },
+    "emoemcmenpro:mt_brain_coral_block_trapdoor": {
+      "textures": "textures/blocks/coral_pink"
+    },
+    "emoemcmenpro:mt_bricks_trapdoor": {
+      "textures": "textures/blocks/brick"
+    },
+    "emoemcmenpro:mt_brown_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_brown"
+    },
+    "emoemcmenpro:mt_brown_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_brown"
+    },
+    "emoemcmenpro:mt_brown_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_brown"
+    },
+    "emoemcmenpro:mt_brown_mushroom_block_trapdoor": {
+      "textures": "textures/blocks/mushroom_block_skin_brown"
+    },
+    "emoemcmenpro:mt_brown_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_brown"
+    },
+    "emoemcmenpro:mt_brown_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_brown"
+    },
+    "emoemcmenpro:mt_brown_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_brown"
+    },
+    "emoemcmenpro:mt_bubble_coral_block_trapdoor": {
+      "textures": "textures/blocks/coral_purple"
+    },
+    "emoemcmenpro:mt_cactus_side_trapdoor": {
+      "textures": "textures/blocks/cactus_side"
+    },
+    "emoemcmenpro:mt_cake_top_trapdoor": {
+      "textures": "textures/blocks/cake_top"
+    },
+    "emoemcmenpro:mt_calcite_trapdoor": {
+      "textures": "textures/blocks/calcite"
+    },
+    "emoemcmenpro:mt_campfire_fire_trapdoor": {
+      "textures": "textures/blocks/campfire"
+    },
+    "emoemcmenpro:mt_cherry_wood_trapdoor": {
+      "textures": "textures/blocks/cherry_log_side"
+    },
+    "emoemcmenpro:mt_chiseled_deepslate_trapdoor": {
+      "textures": "textures/blocks/deepslate/chiseled_deepslate"
+    },
+    "emoemcmenpro:mt_chiseled_nether_bricks_trapdoor": {
+      "textures": "textures/blocks/chiseled_nether_bricks"
+    },
+    "emoemcmenpro:mt_chiseled_polished_blackstone_trapdoor": {
+      "textures": "textures/blocks/chiseled_polished_blackstone"
+    },
+    "emoemcmenpro:mt_chiseled_quartz_block_trapdoor": {
+      "textures": "textures/blocks/quartz_block_chiseled"
+    },
+    "emoemcmenpro:mt_chiseled_stone_bricks_trapdoor": {
+      "textures": "textures/blocks/stonebrick_carved"
+    },
+    "emoemcmenpro:mt_chorus_flower_trapdoor": {
+      "textures": "textures/blocks/chorus_flower"
+    },
+    "emoemcmenpro:mt_chorus_plant_trapdoor": {
+      "textures": "textures/blocks/chorus_plant"
+    },
+    "emoemcmenpro:mt_clay_trapdoor": {
+      "textures": "textures/blocks/clay"
+    },
+    "emoemcmenpro:mt_coal_block_trapdoor": {
+      "textures": "textures/blocks/coal_block"
+    },
+    "emoemcmenpro:mt_coal_ore_trapdoor": {
+      "textures": "textures/blocks/coal_ore"
+    },
+    "emoemcmenpro:mt_coarse_dirt_trapdoor": {
+      "textures": "textures/blocks/coarse_dirt"
+    },
+    "emoemcmenpro:mt_cobbled_deepslate_trapdoor": {
+      "textures": "textures/blocks/deepslate/cobbled_deepslate"
+    },
+    "emoemcmenpro:mt_cobblestone_trapdoor": {
+      "textures": "textures/blocks/cobblestone"
+    },
+    "emoemcmenpro:mt_copper_block_trapdoor": {
+      "textures": "textures/blocks/copper_block"
+    },
+    "emoemcmenpro:mt_copper_ore_trapdoor": {
+      "textures": "textures/blocks/copper_ore"
+    },
+    "emoemcmenpro:mt_cracked_deepslate_bricks_trapdoor": {
+      "textures": "textures/blocks/deepslate/cracked_deepslate_bricks"
+    },
+    "emoemcmenpro:mt_cracked_deepslate_tiles_trapdoor": {
+      "textures": "textures/blocks/deepslate/cracked_deepslate_tiles"
+    },
+    "emoemcmenpro:mt_cracked_nether_bricks_trapdoor": {
+      "textures": "textures/blocks/cracked_nether_bricks"
+    },
+    "emoemcmenpro:mt_cracked_stone_bricks_trapdoor": {
+      "textures": "textures/blocks/stonebrick_cracked"
+    },
+    "emoemcmenpro:mt_crimson_nylium_side_trapdoor": {
+      "textures": "textures/blocks/crimson_nylium_side"
+    },
+    "emoemcmenpro:mt_crimson_nylium_trapdoor": {
+      "textures": "textures/blocks/crimson_nylium_top"
+    },
+    "emoemcmenpro:mt_crimson_stem_top_trapdoor": {
+      "textures": "textures/blocks/huge_fungus/crimson_log_top"
+    },
+    "emoemcmenpro:mt_crimson_stem_trapdoor": {
+      "textures": "textures/blocks/huge_fungus/crimson_log_side"
+    },
+    "emoemcmenpro:mt_crying_obsidian_trapdoor": {
+      "textures": "textures/blocks/crying_obsidian"
+    },
+    "emoemcmenpro:mt_cut_copper_trapdoor": {
+      "textures": "textures/blocks/cut_copper"
+    },
+    "emoemcmenpro:mt_cyan_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_cyan"
+    },
+    "emoemcmenpro:mt_cyan_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_cyan"
+    },
+    "emoemcmenpro:mt_cyan_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_cyan"
+    },
+    "emoemcmenpro:mt_cyan_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_cyan"
+    },
+    "emoemcmenpro:mt_cyan_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_cyan"
+    },
+    "emoemcmenpro:mt_cyan_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_cyan"
+    },
+    "emoemcmenpro:mt_dark_oak_log_top_trapdoor": {
+      "textures": "textures/blocks/log_big_oak_top"
+    },
+    "emoemcmenpro:mt_dark_oak_log_trapdoor": {
+      "textures": "textures/blocks/log_big_oak"
+    },
+    "emoemcmenpro:mt_dark_prismarine_trapdoor": {
+      "textures": "textures/blocks/prismarine_dark"
+    },
+    "emoemcmenpro:mt_deepslate_bricks_trapdoor": {
+      "textures": "textures/blocks/deepslate/deepslate_bricks"
+    },
+    "emoemcmenpro:mt_deepslate_coal_ore_trapdoor": {
+      "textures": "textures/blocks/deepslate/deepslate_coal_ore"
+    },
+    "emoemcmenpro:mt_deepslate_copper_ore_trapdoor": {
+      "textures": "textures/blocks/deepslate/deepslate_copper_ore"
+    },
+    "emoemcmenpro:mt_deepslate_diamond_ore_trapdoor": {
+      "textures": "textures/blocks/deepslate/deepslate_diamond_ore"
+    },
+    "emoemcmenpro:mt_deepslate_emerald_ore_trapdoor": {
+      "textures": "textures/blocks/deepslate/deepslate_emerald_ore"
+    },
+    "emoemcmenpro:mt_deepslate_gold_ore_trapdoor": {
+      "textures": "textures/blocks/deepslate/deepslate_gold_ore"
+    },
+    "emoemcmenpro:mt_deepslate_iron_ore_trapdoor": {
+      "textures": "textures/blocks/deepslate/deepslate_iron_ore"
+    },
+    "emoemcmenpro:mt_deepslate_lapis_ore_trapdoor": {
+      "textures": "textures/blocks/deepslate/deepslate_lapis_ore"
+    },
+    "emoemcmenpro:mt_deepslate_redstone_ore_trapdoor": {
+      "textures": "textures/blocks/deepslate/deepslate_redstone_ore"
+    },
+    "emoemcmenpro:mt_deepslate_tiles_trapdoor": {
+      "textures": "textures/blocks/deepslate/deepslate_tiles"
+    },
+    "emoemcmenpro:mt_deepslate_trapdoor": {
+      "textures": "textures/blocks/deepslate/deepslate"
+    },
+    "emoemcmenpro:mt_diamond_block_trapdoor": {
+      "textures": "textures/blocks/diamond_block"
+    },
+    "emoemcmenpro:mt_diamond_ore_trapdoor": {
+      "textures": "textures/blocks/diamond_ore"
+    },
+    "emoemcmenpro:mt_diorite_trapdoor": {
+      "textures": "textures/blocks/stone_diorite"
+    },
+    "emoemcmenpro:mt_dirt_trapdoor": {
+      "textures": "textures/blocks/dirt"
+    },
+    "emoemcmenpro:mt_dried_kelp_side_trapdoor": {
+      "textures": "textures/blocks/dried_kelp_side_a"
+    },
+    "emoemcmenpro:mt_dried_kelp_top_trapdoor": {
+      "textures": "textures/blocks/dried_kelp_top"
+    },
+    "emoemcmenpro:mt_dripstone_block_trapdoor": {
+      "textures": "textures/blocks/dripstone_block"
+    },
+    "emoemcmenpro:mt_emerald_block_trapdoor": {
+      "textures": "textures/blocks/emerald_block"
+    },
+    "emoemcmenpro:mt_emerald_ore_trapdoor": {
+      "textures": "textures/blocks/emerald_ore"
+    },
+    "emoemcmenpro:mt_end_stone_bricks_trapdoor": {
+      "textures": "textures/blocks/end_bricks"
+    },
+    "emoemcmenpro:mt_end_stone_trapdoor": {
+      "textures": "textures/blocks/end_stone"
+    },
+    "emoemcmenpro:mt_exposed_copper_trapdoor": {
+      "textures": "textures/blocks/exposed_copper"
+    },
+    "emoemcmenpro:mt_exposed_cut_copper_trapdoor": {
+      "textures": "textures/blocks/exposed_cut_copper"
+    },
+    "emoemcmenpro:mt_fire_coral_block_trapdoor": {
+      "textures": "textures/blocks/coral_red"
+    },
+    "emoemcmenpro:mt_gilded_blackstone_trapdoor": {
+      "textures": "textures/blocks/gilded_blackstone"
+    },
+    "emoemcmenpro:mt_glass_trapdoor": {
+      "textures": "textures/blocks/glass"
+    },
+    "emoemcmenpro:mt_glowstone_trapdoor": {
+      "textures": "textures/blocks/glowstone"
+    },
+    "emoemcmenpro:mt_gold_block_trapdoor": {
+      "textures": "textures/blocks/gold_block"
+    },
+    "emoemcmenpro:mt_gold_ore_trapdoor": {
+      "textures": "textures/blocks/gold_ore"
+    },
+    "emoemcmenpro:mt_granite_trapdoor": {
+      "textures": "textures/blocks/stone_granite"
+    },
+    "emoemcmenpro:mt_gravel_trapdoor": {
+      "textures": "textures/blocks/gravel"
+    },
+    "emoemcmenpro:mt_gray_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_gray"
+    },
+    "emoemcmenpro:mt_gray_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_gray"
+    },
+    "emoemcmenpro:mt_gray_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_gray"
+    },
+    "emoemcmenpro:mt_gray_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_gray"
+    },
+    "emoemcmenpro:mt_gray_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_gray"
+    },
+    "emoemcmenpro:mt_gray_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_gray"
+    },
+    "emoemcmenpro:mt_green_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_green"
+    },
+    "emoemcmenpro:mt_green_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_green"
+    },
+    "emoemcmenpro:mt_green_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_green"
+    },
+    "emoemcmenpro:mt_green_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_green"
+    },
+    "emoemcmenpro:mt_green_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_green"
+    },
+    "emoemcmenpro:mt_green_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_green"
+    },
+    "emoemcmenpro:mt_hay_block_side_trapdoor": {
+      "textures": "textures/blocks/hay_block_side"
+    },
+    "emoemcmenpro:mt_hay_block_top_trapdoor": {
+      "textures": "textures/blocks/hay_block_top"
+    },
+    "emoemcmenpro:mt_honey_block_top_trapdoor": {
+      "textures": "textures/blocks/honey_top"
+    },
+    "emoemcmenpro:mt_honeycomb_block_trapdoor": {
+      "textures": "textures/blocks/honeycomb"
+    },
+    "emoemcmenpro:mt_horn_coral_block_trapdoor": {
+      "textures": "textures/blocks/coral_yellow"
+    },
+    "emoemcmenpro:mt_ice_trapdoor": {
+      "textures": "textures/blocks/ice"
+    },
+    "emoemcmenpro:mt_iron_block_trapdoor": {
+      "textures": "textures/blocks/iron_block"
+    },
+    "emoemcmenpro:mt_iron_ore_trapdoor": {
+      "textures": "textures/blocks/iron_ore"
+    },
+    "emoemcmenpro:mt_jungle_log_top_trapdoor": {
+      "textures": "textures/blocks/log_jungle_top"
+    },
+    "emoemcmenpro:mt_jungle_log_trapdoor": {
+      "textures": "textures/blocks/log_jungle"
+    },
+    "emoemcmenpro:mt_lapis_block_trapdoor": {
+      "textures": "textures/blocks/lapis_block"
+    },
+    "emoemcmenpro:mt_lapis_ore_trapdoor": {
+      "textures": "textures/blocks/lapis_ore"
+    },
+    "emoemcmenpro:mt_lava_flow_trapdoor": {
+      "textures": "textures/blocks/lava_flow"
+    },
+    "emoemcmenpro:mt_lava_still_trapdoor": {
+      "textures": "textures/blocks/lava_still"
+    },
+    "emoemcmenpro:mt_light_blue_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_light_blue"
+    },
+    "emoemcmenpro:mt_light_blue_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_light_blue"
+    },
+    "emoemcmenpro:mt_light_blue_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_light_blue"
+    },
+    "emoemcmenpro:mt_light_blue_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_light_blue"
+    },
+    "emoemcmenpro:mt_light_blue_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_light_blue"
+    },
+    "emoemcmenpro:mt_light_blue_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_light_blue"
+    },
+    "emoemcmenpro:mt_light_gray_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_silver"
+    },
+    "emoemcmenpro:mt_light_gray_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_silver"
+    },
+    "emoemcmenpro:mt_light_gray_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_silver"
+    },
+    "emoemcmenpro:mt_light_gray_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_silver"
+    },
+    "emoemcmenpro:mt_light_gray_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_silver"
+    },
+    "emoemcmenpro:mt_light_gray_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_silver"
+    },
+    "emoemcmenpro:mt_lime_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_lime"
+    },
+    "emoemcmenpro:mt_lime_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_lime"
+    },
+    "emoemcmenpro:mt_lime_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_lime"
+    },
+    "emoemcmenpro:mt_lime_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_lime"
+    },
+    "emoemcmenpro:mt_lime_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_lime"
+    },
+    "emoemcmenpro:mt_lime_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_lime"
+    },
+    "emoemcmenpro:mt_magenta_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_magenta"
+    },
+    "emoemcmenpro:mt_magenta_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_magenta"
+    },
+    "emoemcmenpro:mt_magenta_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_magenta"
+    },
+    "emoemcmenpro:mt_magenta_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_magenta"
+    },
+    "emoemcmenpro:mt_magenta_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_magenta"
+    },
+    "emoemcmenpro:mt_magenta_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_magenta"
+    },
+    "emoemcmenpro:mt_magma_trapdoor": {
+      "textures": "textures/blocks/magma"
+    },
+    "emoemcmenpro:mt_mangrove_wood_trapdoor": {
+      "textures": "textures/blocks/mangrove_log_side"
+    },
+    "emoemcmenpro:mt_melon_side_trapdoor": {
+      "textures": "textures/blocks/melon_side"
+    },
+    "emoemcmenpro:mt_moss_block_trapdoor": {
+      "textures": "textures/blocks/moss_block"
+    },
+    "emoemcmenpro:mt_mossy_cobblestone_trapdoor": {
+      "textures": "textures/blocks/cobblestone_mossy"
+    },
+    "emoemcmenpro:mt_mossy_stone_bricks_trapdoor": {
+      "textures": "textures/blocks/stonebrick_mossy"
+    },
+    "emoemcmenpro:mt_mud_bricks_trapdoor": {
+      "textures": "textures/blocks/mud_bricks"
+    },
+    "emoemcmenpro:mt_mud_trapdoor": {
+      "textures": "textures/blocks/mud"
+    },
+    "emoemcmenpro:mt_muddy_mangrove_roots_trapdoor": {
+      "textures": "textures/blocks/muddy_mangrove_roots_top"
+    },
+    "emoemcmenpro:mt_mushroom_stem_trapdoor": {
+      "textures": "textures/blocks/mushroom_block_skin_stem"
+    },
+    "emoemcmenpro:mt_mycelium_top_trapdoor": {
+      "textures": "textures/blocks/mycelium_top"
+    },
+    "emoemcmenpro:mt_nether_bricks_trapdoor": {
+      "textures": "textures/blocks/nether_brick"
+    },
+    "emoemcmenpro:mt_nether_gold_ore_trapdoor": {
+      "textures": "textures/blocks/nether_gold_ore"
+    },
+    "emoemcmenpro:mt_nether_portal_trapdoor": {
+      "textures": "textures/blocks/portal"
+    },
+    "emoemcmenpro:mt_nether_quartz_ore_trapdoor": {
+      "textures": "textures/blocks/quartz_ore"
+    },
+    "emoemcmenpro:mt_nether_wart_block_trapdoor": {
+      "textures": "textures/blocks/nether_wart_block"
+    },
+    "emoemcmenpro:mt_netherite_block_trapdoor": {
+      "textures": "textures/blocks/netherite_block"
+    },
+    "emoemcmenpro:mt_netherrack_trapdoor": {
+      "textures": "textures/blocks/netherrack"
+    },
+    "emoemcmenpro:mt_oak_log_top_trapdoor": {
+      "textures": "textures/blocks/log_oak_top"
+    },
+    "emoemcmenpro:mt_oak_log_trapdoor": {
+      "textures": "textures/blocks/log_oak"
+    },
+    "emoemcmenpro:mt_obsidian_trapdoor": {
+      "textures": "textures/blocks/obsidian"
+    },
+    "emoemcmenpro:mt_ochre_froglight_trapdoor": {
+      "textures": "textures/blocks/ochre_froglight_top"
+    },
+    "emoemcmenpro:mt_orange_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_orange"
+    },
+    "emoemcmenpro:mt_orange_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_orange"
+    },
+    "emoemcmenpro:mt_orange_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_orange"
+    },
+    "emoemcmenpro:mt_orange_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_orange"
+    },
+    "emoemcmenpro:mt_orange_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_orange"
+    },
+    "emoemcmenpro:mt_orange_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_orange"
+    },
+    "emoemcmenpro:mt_oxidized_copper_trapdoor": {
+      "textures": "textures/blocks/oxidized_copper"
+    },
+    "emoemcmenpro:mt_oxidized_cut_copper_trapdoor": {
+      "textures": "textures/blocks/oxidized_cut_copper"
+    },
+    "emoemcmenpro:mt_packed_ice_trapdoor": {
+      "textures": "textures/blocks/ice_packed"
+    },
+    "emoemcmenpro:mt_packed_mud_trapdoor": {
+      "textures": "textures/blocks/packed_mud"
+    },
+    "emoemcmenpro:mt_pearlescent_froglight_trapdoor": {
+      "textures": "textures/blocks/pearlescent_froglight_top"
+    },
+    "emoemcmenpro:mt_pink_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_pink"
+    },
+    "emoemcmenpro:mt_pink_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_pink"
+    },
+    "emoemcmenpro:mt_pink_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_pink"
+    },
+    "emoemcmenpro:mt_pink_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_pink"
+    },
+    "emoemcmenpro:mt_pink_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_pink"
+    },
+    "emoemcmenpro:mt_pink_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_pink"
+    },
+    "emoemcmenpro:mt_podzol_top_trapdoor": {
+      "textures": "textures/blocks/dirt_podzol_top"
+    },
+    "emoemcmenpro:mt_polished_andesite_trapdoor": {
+      "textures": "textures/blocks/stone_andesite_smooth"
+    },
+    "emoemcmenpro:mt_polished_basalt_side_trapdoor": {
+      "textures": "textures/blocks/polished_basalt_side"
+    },
+    "emoemcmenpro:mt_polished_basalt_top_trapdoor": {
+      "textures": "textures/blocks/polished_basalt_top"
+    },
+    "emoemcmenpro:mt_polished_blackstone_bricks_trapdoor": {
+      "textures": "textures/blocks/polished_blackstone_bricks"
+    },
+    "emoemcmenpro:mt_polished_deepslate_trapdoor": {
+      "textures": "textures/blocks/deepslate/polished_deepslate"
+    },
+    "emoemcmenpro:mt_polished_diorite_trapdoor": {
+      "textures": "textures/blocks/stone_diorite_smooth"
+    },
+    "emoemcmenpro:mt_polished_granite_trapdoor": {
+      "textures": "textures/blocks/stone_granite_smooth"
+    },
+    "emoemcmenpro:mt_prismarine_bricks_trapdoor": {
+      "textures": "textures/blocks/prismarine_bricks"
+    },
+    "emoemcmenpro:mt_prismarine_trapdoor": {
+      "textures": "textures/blocks/prismarine_rough"
+    },
+    "emoemcmenpro:mt_pumpkin_side_trapdoor": {
+      "textures": "textures/blocks/pumpkin_side"
+    },
+    "emoemcmenpro:mt_purple_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_purple"
+    },
+    "emoemcmenpro:mt_purple_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_purple"
+    },
+    "emoemcmenpro:mt_purple_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_purple"
+    },
+    "emoemcmenpro:mt_purple_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_purple"
+    },
+    "emoemcmenpro:mt_purple_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_purple"
+    },
+    "emoemcmenpro:mt_purple_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_purple"
+    },
+    "emoemcmenpro:mt_purpur_block_trapdoor": {
+      "textures": "textures/blocks/purpur_block"
+    },
+    "emoemcmenpro:mt_purpur_pillar_trapdoor": {
+      "textures": "textures/blocks/purpur_pillar"
+    },
+    "emoemcmenpro:mt_quartz_block_side_trapdoor": {
+      "textures": "textures/blocks/quartz_block_side"
+    },
+    "emoemcmenpro:mt_quartz_bricks_trapdoor": {
+      "textures": "textures/blocks/quartz_bricks"
+    },
+    "emoemcmenpro:mt_quartz_pillar_top_trapdoor": {
+      "textures": "textures/blocks/quartz_block_lines_top"
+    },
+    "emoemcmenpro:mt_quartz_pillar_trapdoor": {
+      "textures": "textures/blocks/quartz_block_lines"
+    },
+    "emoemcmenpro:mt_raw_copper_block_trapdoor": {
+      "textures": "textures/blocks/raw_copper_block"
+    },
+    "emoemcmenpro:mt_raw_gold_block_trapdoor": {
+      "textures": "textures/blocks/raw_gold_block"
+    },
+    "emoemcmenpro:mt_raw_iron_block_trapdoor": {
+      "textures": "textures/blocks/raw_iron_block"
+    },
+    "emoemcmenpro:mt_red_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_red"
+    },
+    "emoemcmenpro:mt_red_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_red"
+    },
+    "emoemcmenpro:mt_red_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_red"
+    },
+    "emoemcmenpro:mt_red_mushroom_block_trapdoor": {
+      "textures": "textures/blocks/mushroom_block_skin_red"
+    },
+    "emoemcmenpro:mt_red_nether_bricks_trapdoor": {
+      "textures": "textures/blocks/red_nether_brick"
+    },
+    "emoemcmenpro:mt_red_sand_trapdoor": {
+      "textures": "textures/blocks/red_sand"
+    },
+    "emoemcmenpro:mt_red_sandstone_top_trapdoor": {
+      "textures": "textures/blocks/red_sandstone_top"
+    },
+    "emoemcmenpro:mt_red_sandstone_trapdoor": {
+      "textures": "textures/blocks/red_sandstone_normal"
+    },
+    "emoemcmenpro:mt_red_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_red"
+    },
+    "emoemcmenpro:mt_red_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_red"
+    },
+    "emoemcmenpro:mt_red_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_red"
+    },
+    "emoemcmenpro:mt_redstone_block_trapdoor": {
+      "textures": "textures/blocks/redstone_block"
+    },
+    "emoemcmenpro:mt_redstone_ore_trapdoor": {
+      "textures": "textures/blocks/redstone_ore"
+    },
+    "emoemcmenpro:mt_reinforced_deepslate_trapdoor": {
+      "textures": "textures/blocks/reinforced_deepslate_side"
+    },
+    "emoemcmenpro:mt_rooted_dirt_trapdoor": {
+      "textures": "textures/blocks/dirt_with_roots"
+    },
+    "emoemcmenpro:mt_s_trapdoor": {
+      "textures": "textures/blocks/moretrapdoor/strange_frame"
+    },
+    "emoemcmenpro:mt_sand_trapdoor": {
+      "textures": "textures/blocks/sand"
+    },
+    "emoemcmenpro:mt_sandstone_top_trapdoor": {
+      "textures": "textures/blocks/sandstone_top"
+    },
+    "emoemcmenpro:mt_sandstone_trapdoor": {
+      "textures": "textures/blocks/sandstone_normal"
+    },
+    "emoemcmenpro:mt_sculk_catalyst_trapdoor": {
+      "textures": "textures/blocks/sculk_catalyst_side"
+    },
+    "emoemcmenpro:mt_sculk_trapdoor": {
+      "textures": "textures/blocks/sculk"
+    },
+    "emoemcmenpro:mt_sea_lantern_trapdoor": {
+      "textures": "textures/blocks/sea_lantern"
+    },
+    "emoemcmenpro:mt_shroomlight_trapdoor": {
+      "textures": "textures/blocks/shroomlight"
+    },
+    "emoemcmenpro:mt_slime_block_trapdoor": {
+      "textures": "textures/blocks/slime"
+    },
+    "emoemcmenpro:mt_smooth_basalt_trapdoor": {
+      "textures": "textures/blocks/smooth_basalt"
+    },
+    "emoemcmenpro:mt_smooth_stone_trapdoor": {
+      "textures": "textures/blocks/stone_slab_top"
+    },
+    "emoemcmenpro:mt_snow_trapdoor": {
+      "textures": "textures/blocks/snow"
+    },
+    "emoemcmenpro:mt_soul_campfire_fire_trapdoor": {
+      "textures": "textures/blocks/soul_campfire"
+    },
+    "emoemcmenpro:mt_soul_sand_trapdoor": {
+      "textures": "textures/blocks/soul_sand"
+    },
+    "emoemcmenpro:mt_soul_soil_trapdoor": {
+      "textures": "textures/blocks/soul_soil"
+    },
+    "emoemcmenpro:mt_spawner_trapdoor": {
+      "textures": "textures/blocks/mob_spawner"
+    },
+    "emoemcmenpro:mt_sponge_trapdoor": {
+      "textures": "textures/blocks/sponge"
+    },
+    "emoemcmenpro:mt_spruce_log_top_trapdoor": {
+      "textures": "textures/blocks/log_spruce_top"
+    },
+    "emoemcmenpro:mt_spruce_log_trapdoor": {
+      "textures": "textures/blocks/log_spruce"
+    },
+    "emoemcmenpro:mt_stone_bricks_trapdoor": {
+      "textures": "textures/blocks/stonebrick"
+    },
+    "emoemcmenpro:mt_stone_trapdoor": {
+      "textures": "textures/blocks/stone"
+    },
+    "emoemcmenpro:mt_stripped_acacia_log_trapdoor": {
+      "textures": "textures/blocks/stripped_acacia_log"
+    },
+    "emoemcmenpro:mt_stripped_bamboo_block_trapdoor": {
+      "textures": "textures/blocks/stripped_bamboo_block"
+    },
+    "emoemcmenpro:mt_stripped_birch_log_trapdoor": {
+      "textures": "textures/blocks/stripped_birch_log"
+    },
+    "emoemcmenpro:mt_stripped_cherry_wood_trapdoor": {
+      "textures": "textures/blocks/stripped_cherry_log_side"
+    },
+    "emoemcmenpro:mt_stripped_crimson_stem_trapdoor": {
+      "textures": "textures/blocks/huge_fungus/stripped_crimson_stem_side"
+    },
+    "emoemcmenpro:mt_stripped_dark_oak_log_trapdoor": {
+      "textures": "textures/blocks/stripped_dark_oak_log"
+    },
+    "emoemcmenpro:mt_stripped_jungle_log_trapdoor": {
+      "textures": "textures/blocks/stripped_jungle_log"
+    },
+    "emoemcmenpro:mt_stripped_mangrove_wood_trapdoor": {
+      "textures": "textures/blocks/stripped_mangrove_log_side"
+    },
+    "emoemcmenpro:mt_stripped_oak_log_trapdoor": {
+      "textures": "textures/blocks/stripped_oak_log"
+    },
+    "emoemcmenpro:mt_stripped_spruce_log_trapdoor": {
+      "textures": "textures/blocks/stripped_spruce_log"
+    },
+    "emoemcmenpro:mt_stripped_warped_stem_trapdoor": {
+      "textures": "textures/blocks/huge_fungus/stripped_warped_stem_side"
+    },
+    "emoemcmenpro:mt_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay"
+    },
+    "emoemcmenpro:mt_tube_coral_block_trapdoor": {
+      "textures": "textures/blocks/coral_blue"
+    },
+    "emoemcmenpro:mt_tuff_trapdoor": {
+      "textures": "textures/blocks/tuff"
+    },
+    "emoemcmenpro:mt_verdant_froglight_trapdoor": {
+      "textures": "textures/blocks/verdant_froglight_top"
+    },
+    "emoemcmenpro:mt_warped_nylium_side_trapdoor": {
+      "textures": "textures/blocks/warped_nylium_side"
+    },
+    "emoemcmenpro:mt_warped_nylium_trapdoor": {
+      "textures": "textures/blocks/warped_nylium_top"
+    },
+    "emoemcmenpro:mt_warped_stem_top_trapdoor": {
+      "textures": "textures/blocks/huge_fungus/warped_stem_top"
+    },
+    "emoemcmenpro:mt_warped_stem_trapdoor": {
+      "textures": "textures/blocks/huge_fungus/warped_stem_side"
+    },
+    "emoemcmenpro:mt_warped_wart_block_trapdoor": {
+      "textures": "textures/blocks/warped_wart_block"
+    },
+    "emoemcmenpro:mt_weathered_copper_trapdoor": {
+      "textures": "textures/blocks/weathered_copper"
+    },
+    "emoemcmenpro:mt_weathered_cut_copper_trapdoor": {
+      "textures": "textures/blocks/weathered_cut_copper"
+    },
+    "emoemcmenpro:mt_wet_sponge_trapdoor": {
+      "textures": "textures/blocks/sponge_wet"
+    },
+    "emoemcmenpro:mt_white_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_white"
+    },
+    "emoemcmenpro:mt_white_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_white"
+    },
+    "emoemcmenpro:mt_white_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_white"
+    },
+    "emoemcmenpro:mt_white_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_white"
+    },
+    "emoemcmenpro:mt_white_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_white"
+    },
+    "emoemcmenpro:mt_white_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_white"
+    },
+    "emoemcmenpro:mt_yellow_concrete_powder_trapdoor": {
+      "textures": "textures/blocks/concrete_powder_yellow"
+    },
+    "emoemcmenpro:mt_yellow_concrete_trapdoor": {
+      "textures": "textures/blocks/concrete_yellow"
+    },
+    "emoemcmenpro:mt_yellow_glazed_terracotta_trapdoor": {
+      "textures": "textures/blocks/glazed_terracotta_yellow"
+    },
+    "emoemcmenpro:mt_yellow_stained_glass_trapdoor": {
+      "textures": "textures/blocks/glass_yellow"
+    },
+    "emoemcmenpro:mt_yellow_terracotta_trapdoor": {
+      "textures": "textures/blocks/hardened_clay_stained_yellow"
+    },
+    "emoemcmenpro:mt_yellow_wool_trapdoor": {
+      "textures": "textures/blocks/wool_colored_yellow"
+    }
+  }
+}
